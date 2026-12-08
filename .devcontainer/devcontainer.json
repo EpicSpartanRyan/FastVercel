@@ -22,9 +22,19 @@
 					"tests"
 				]
 			},
+			// Del silver pack solo las útiles: sin Pylance (ty es el language server),
+			// sin black (ruff ya formatea), sin Jupyter/Django/Dash/AREPL/Mintlify/spell checker,
+			// sin las de IA que duplican a Cline, sin las inútiles dentro de un contenedor.
 			"extensions": [
-				"streetsidesoftware.code-spell-checker",
-				"4bde9604-932c-638d-b5d2-db273992f59c.python-silver-pack",
+				"ms-python.python",
+				"ms-python.debugpy",
+				"charliermarsh.ruff",
+				"aaron-bond.better-comments",
+				"KevinRose.vsc-python-indent",
+				"njpwerner.autodocstring",
+				"oderwat.indent-rainbow",
+				"PKief.material-icon-theme",
+				"GitHub.github-vscode-theme",
 				"qwtel.sqlite-viewer",
 				"ms-ossdata.vscode-pgsql",
 				"FastAPILabs.fastapi-vscode",
