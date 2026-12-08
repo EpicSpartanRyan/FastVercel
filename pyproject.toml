@@ -13,7 +13,7 @@ extra-paths = ["app"]
 src = ["app"]
 
 [tool.ruff.lint]
-# The .py files are imported modules, not executables. The executable bit
-# comes from the Windows mount (every file looks +x inside the container),
-# not from intent, so the missing-shebang warning is noise here.
-ignore = ["EXE001"]
+# Los .py son módulos importados, no ejecutables. El bit de ejecutable no
+# significa nada aquí: el montaje de Windows marca todo como +x dentro del
+# contenedor, así que todas las reglas de shebang/ejecutable (EXE) son ruido.
+ignore = ["EXE"]

@@ -21,6 +21,10 @@
 		"vscode": {
 			"settings": {
 				"python.defaultInterpreterPath": "${workspaceFolder}/app/.venv/bin/python",
+				// Pylance se quitó de las extensiones porque choca con ty, pero vuelve
+				// como dependencia de ms-python.python. Sin servidor de lenguaje, ty
+				// queda como único language server y no hay diagnósticos duplicados.
+				"python.languageServer": "None",
 				// Para que Pylance (si está presente) resuelva `main` y `dependencies.*` desde app/.
 				"python.analysis.extraPaths": [
 					"${workspaceFolder}/app"
