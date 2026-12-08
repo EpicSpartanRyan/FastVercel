@@ -47,6 +47,12 @@ database file, and nothing the user did not ask for.
 - `GET /` is the welcome page: it shows the stack (backend and frontend
   libraries) Django-style, with the frontend libraries loaded from
   their CDNs and each driving one visible effect.
+- The welcome page has light and dark palettes as CSS variables in
+  `app/templates/index.html` (light: rose `#FAF6F6` / `#EFE0E3` /
+  `#9D4E5E` / `#C98A96` / `#332326`; dark: violet `#0B0A14` / `#1C1A2E` /
+  `#8B7CF6` / `#5B5BD6` / `#EDEDF7`), a toggle in the top bar that shows
+  the active mode and persists it in `localStorage`, and FastAPI Cloud /
+  Vercel deploy buttons below the stack.
 - The frontend versions are pinned in `app/routes/pages.py`; the backend
   versions are read from the installed packages at runtime.
 - htmx (2.0.11, CDN) drives the interactive users demo at `GET /usuarios`:
