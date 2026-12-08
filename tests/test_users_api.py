@@ -86,3 +86,50 @@ def test_delete_user(client):
     response = client.delete(f"/users/{created['id']}")
     assert response.status_code == 204
     assert client.get(f"/users/{created['id']}").status_code == 404
+
+
+def test_usuarios_page_renders(client):
+    response = client.get("/usuarios")
+    assert response.status_code == 200
+    assert "text/html" in response.headers["content-type"]
+    assert "htmx" in response.text
+    assert "htmx.org@2.0.11" in response.text
+
+
+def test_usuarios_create_edit_delete_via_htmx(client):
+    # Crear por formulario, como lo haría htmx.
+    response = client.post(
+        "/usuarios",
+        data={"username": "htmxuser", "email": "htmx@example.com", "password": "secret"},
+        headers={"HX-Request": "true"},
+    )
+    assert response.status_code == 201
+    assert "<tr" in response.text
+    assert "htmxuser" in response.text
+
+    user_id = next(
+        u["id"] for u in client.get("/users/").json() if u["username"] == "htmxuser"
+    )
+
+    # Fila de edición.
+    response = client.get(f"/usuarios/{user_id}/editar")
+    assert response.status_code == 200
+    assert "hx-patch" in response.text
+    assert 'value="htmxuser"' in response.text
+
+    # Actualizar por formulario.
+    response = client.patch(
+        f"/usuarios/{user_id}",
+        data={"username": "htmxuser2", "email": "htmx2@example.com"},
+        headers={"HX-Request": "true"},
+    )
+    assert response.status_code == 200
+    assert "htmxuser2" in response.text
+
+    # Borrar.
+    response = client.delete(f"/usuarios/{user_id}", headers={"HX-Request": "true"})
+    assert response.status_code == 200
+    assert response.text == ""
+
+    # La fila ya no existe.
+    assert client.get(f"/usuarios/{user_id}/fila").status_code == 404

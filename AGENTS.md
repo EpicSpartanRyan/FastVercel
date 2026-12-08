@@ -45,10 +45,14 @@ database file, and nothing the user did not ask for.
 - Jinja2 renders the pages, from `app/templates/`; the routes live in
   `app/routes/pages.py`.
 - `GET /` is the welcome page: it shows the stack (backend and frontend
-  libraries) Django-style, with the four frontend libraries loaded from
+  libraries) Django-style, with the frontend libraries loaded from
   their CDNs and each driving one visible effect.
 - The frontend versions are pinned in `app/routes/pages.py`; the backend
   versions are read from the installed packages at runtime.
+- htmx (2.0.11, CDN) drives the interactive users demo at `GET /usuarios`:
+  the page and its row fragments live in `app/routes/users_pages.py` and
+  `app/templates/usuarios.html` plus the `_user_row*.html` partials. The
+  JSON API at `/users` is a separate presentation over the same store.
 
 ## MCP servers
 

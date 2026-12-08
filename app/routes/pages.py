@@ -10,7 +10,7 @@ from fastapi.templating import Jinja2Templates
 router = APIRouter()
 templates = Jinja2Templates(directory=Path(__file__).resolve().parent.parent / "templates")
 
-# Frontend: las cuatro librerías, con el CDN y la versión que carga la página.
+# Frontend: las librerías, con el CDN y la versión que carga la página.
 FRONTEND = [
     {
         "name": "GSAP",
@@ -35,6 +35,12 @@ FRONTEND = [
         "version": "5.13.0",
         "cdn": "https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.13.0/lottie.min.js",
         "note": "La animación de éxito de arriba, en SVG.",
+    },
+    {
+        "name": "htmx",
+        "version": "2.0.11",
+        "cdn": "https://cdn.jsdelivr.net/npm/htmx.org@2.0.11/dist/htmx.min.js",
+        "note": "Las páginas interactivas sin recargar: la lista de usuarios.",
     },
 ]
 
