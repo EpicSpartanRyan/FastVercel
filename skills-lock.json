@@ -28,6 +28,13 @@
       "source": "mattpocock/skills",
       "sourceType": "github"
     },
+    "functional-core-imperative-shell": {
+      "commit": "6a0a00b656a40aae5306586f94ae3bda1fe9a743",
+      "computedHash": "045175144ab1b02266a8b5bd888b97dc881edf11167137dad682f2a76b1d2e1c",
+      "skillPath": "skills/functional-core-imperative-shell/SKILL.md",
+      "source": "EpicSpartanRyan/functional-core-imperative-shell",
+      "sourceType": "github"
+    },
     "implement": {
       "commit": "58af1d77d729302e277e034758973e42561a63f8",
       "computedHash": "43dc4210365127ca186694fea36940df3dd4d185a39c2b7eea8b1eeb9d730be6",
