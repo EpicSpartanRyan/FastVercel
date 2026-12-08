@@ -30,16 +30,15 @@
 				"ms-python.debugpy",
 				"charliermarsh.ruff",
 				"aaron-bond.better-comments",
-				"KevinRose.vsc-python-indent",
-				"njpwerner.autodocstring",
-				"oderwat.indent-rainbow",
-				"PKief.material-icon-theme",
-				"GitHub.github-vscode-theme",
 				"qwtel.sqlite-viewer",
 				"ms-ossdata.vscode-pgsql",
-				"FastAPILabs.fastapi-vscode",
 				"astral-sh.ty",
-				"saoudrizwan.claude-dev"
+				"saoudrizwan.claude-dev",
+				"ms-azuretools.vscode-containers",
+				"ms-azuretools.vscode-docker",
+				"docker.docker",
+				"GitHub.vscode-pull-request-github",
+        		"github.vscode-github-actions"
 			]
 		}
 	},
