@@ -7,4 +7,8 @@ __pycache__/
 .venv/
 # Agent skills instaladas (se restauran con `npx skills install`).
 .agents/
+# VS Code genera este lock al construir el contenedor; es local a cada máquina.
+.devcontainer/devcontainer-lock.json
+# Caché de pytest.
+.pytest_cache/
 
