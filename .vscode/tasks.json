@@ -82,10 +82,24 @@
       "command": "echo 'FastVercel environment ready.'",
       "dependsOn": [
         "Skills and MCP Servers: Install",
+        "FastVercel: Sync uv dependencies",
         "FastVercel: Test"
       ],
       "dependsOrder": "sequence",
       "label": "Environment: Run all first time recommended tasks",
+      "presentation": {
+        "panel": "shared",
+        "reveal": "always"
+      },
+      "problemMatcher": [],
+      "type": "shell"
+    },
+    {
+      "command": "uv sync --project app --extra dev --no-install-project",
+      "label": "FastVercel: Sync uv dependencies",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
       "presentation": {
         "panel": "shared",
         "reveal": "always"
