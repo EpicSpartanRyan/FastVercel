@@ -1,15 +1,85 @@
-# --- archivo: tests/test_users_api.py ---
+import os
+import sys
+
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "app"))
+
 import pytest
 from fastapi.testclient import TestClient
-from app.main import app
-from app.dependencies.database import init_db
+from sqlalchemy.pool import StaticPool
+from sqlmodel import Session, SQLModel, create_engine
 
-# Create a test client
-client = TestClient(app)
+from dependencies.database import get_session
+from main import app
 
-def test_root():
+test_engine = create_engine(
+    "sqlite://",
+    connect_args={"check_same_thread": False},
+    poolclass=StaticPool,
+)
+SQLModel.metadata.create_all(test_engine)
+
+
+def get_test_session():
+    with Session(test_engine) as session:
+        yield session
+
+
+app.dependency_overrides[get_session] = get_test_session
+
+
+@pytest.fixture(scope="module")
+def client():
+    with TestClient(app) as c:
+        yield c
+
+
+def test_root(client):
     response = client.get("/")
     assert response.status_code == 200
     assert response.json() == {"message": "Hello World"}
 
-# Additional tests would be added here as specified in the requirements
+
+def test_create_user(client):
+    response = client.post(
+        "/users/",
+        json={"username": "ada", "email": "ada@example.com", "password": "secret"},
+    )
+    assert response.status_code == 201
+    body = response.json()
+    assert body["username"] == "ada"
+    assert body["email"] == "ada@example.com"
+    assert "id" in body
+    assert "password" not in body
+
+
+def test_read_users(client):
+    response = client.get("/users/")
+    assert response.status_code == 200
+    assert any(u["username"] == "ada" for u in response.json())
+
+
+def test_read_user_not_found(client):
+    response = client.get("/users/9999")
+    assert response.status_code == 404
+
+
+def test_update_user(client):
+    created = client.post(
+        "/users/",
+        json={"username": "grace", "email": "grace@example.com", "password": "secret"},
+    ).json()
+    response = client.patch(
+        f"/users/{created['id']}", json={"username": "gracehopper"}
+    )
+    assert response.status_code == 200
+    assert response.json()["username"] == "gracehopper"
+
+
+def test_delete_user(client):
+    created = client.post(
+        "/users/",
+        json={"username": "alan", "email": "alan@example.com", "password": "secret"},
+    ).json()
+    response = client.delete(f"/users/{created['id']}")
+    assert response.status_code == 204
+    assert client.get(f"/users/{created['id']}").status_code == 404

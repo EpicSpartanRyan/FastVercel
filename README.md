@@ -1,42 +1,51 @@
-# Distributed AI of Things (AIoT) - Production Stack
+# FastVercel
 
-<div align="center">
-  
-<img width="1159" height="1603" alt="image" src="https://github.com/user-attachments/assets/9cf920b1-e2fa-4b3d-92fc-a1d0f992edbb" />
-<img width="1159" height="1251" alt="image" src="https://github.com/user-attachments/assets/52466eda-5672-4163-8873-d02664a01632" />
+Un FastAPI mínimo con SQLite, listo para desplegar en Vercel como serverless function y para correr en local con uvicorn. Nació como una poda del stack Mix: fuera todo lo de IA, workers, brokers y servicios externos. Queda solo la API.
 
-</div>
+## Qué hay
 
-Un stack tecnológico de alto rendimiento diseñado para aplicaciones de inteligencia artificial en tiempo real, distribuidas e infinitamente escalables en la nube, conectadas directamente al mundo físico mediante millones o billones de dispositivos del Internet Industrial de las Cosas (IIoT).
+- `GET /` — saludo.
+- CRUD de usuarios en `/users` (crear, listar, leer, actualizar, borrar), con esquemas Pydantic como frontera de parseo y SQLModel para la persistencia.
 
----
+## Correr en local
 
-## 🏗️ Arquitectura del Sistema
+```bash
+uv sync --extra dev
+cd app
+uvicorn main:app --reload
+```
 
-<div align="center">
+Abrir http://127.0.0.1:8000/docs para la documentación interactiva.
 
-<img width="811" height="1777" alt="image" src="https://github.com/user-attachments/assets/26810404-8e49-4f75-992f-8301f6855b6a" />
+Los tests van con `pytest` desde la raíz del repo.
 
+## Desplegar en Vercel
 
-</div>
+El repo ya trae `api/index.py` (adaptador Mangum), `vercel.json` y `requirements.txt`. Solo hay que importar el repo en Vercel y poner la variable de entorno:
 
-La arquitectura desacopla la ingesta masiva de dispositivos físicos y la procesa a través de una tubería optimizada de alto rendimiento:
+```
+DATABASE_URL=sqlite:////tmp/fastvercel.db
+```
 
-* **Ingesta y Conectividad Edge:** **EMQX** actúa como el broker y sistema de mensajería IoT central, soportando millones de conexiones simultáneas mediante formatos como JSON y Protobuf con baja latencia.
-* **Orquestación y Caché:** **Dragonfly** funge como la columna vertebral de caché ultrarrápida y cola de mensajes para la coordinación de múltiples *workers*.
-* **Procesamiento Distribuido:** **Celery** desacopla las tareas pesadas ejecutando cargas de trabajo en paralelo con **PyTorch**, **CuPy**, **Polars** y **DuckDB**.
-* **Persistencias Especializadas:** 
-  * **OceanBase:** Base de datos NewSQL distribuida para almacenamiento transaccional y analítico híbrido (HTAP).
-  * **Milvus:** Motor vectorial optimizado para búsqueda híbrida, multimodal y cargas de IA.
-* **Capa de Aplicación:** **FastAPI** expone servicios REST, gRPC y WebSockets de altísimo rendimiento con soporte nativo para corrutinas (*asyncio*).
+## Nota sobre SQLite
 
----
+En local la base vive en `./fastvercel.db`. En Vercel el sistema de archivos es de solo lectura salvo `/tmp`, así que el archivo vive ahí y los datos son efímeros: se resetean con cada cold start. Para empezar y probar está bien; cuando se quiera persistencia, el paso es Turso (SQLite en la nube), que solo exige cambiar `DATABASE_URL` y el driver, no el código.
 
-## 🛠️ Componentes y Tecnologías Clave
+## Estructura
 
-* **Gestión de Dependencias con `uv`**: Migrado completamente al gestor ultrarrápido `uv` para una resolución de dependencias óptima y tiempos de compilación mínimos.
-* **Entorno de Desarrollo (Devcontainer)**: Configurado nativamente mediante `docker-compose.yml` para garantizar paridad absoluta entre entornos locales y de producción, integrando una consola **tmux** autoacoplada al iniciar el contenedor.
-* **Gestión de Base de Datos y Migraciones**: Implementación de **SQLModel** como ORM moderno basado en Pydantic y SQLAlchemy, acompañado de **Alembic** para el control de versiones y migraciones de esquemas.
-* **Monitoreo y Visualización de Contenedores**: Incluye **DockGraph** para graficar en tiempo real las relaciones, estado y métricas de todos los servicios del stack.
-
----
+```
+fastvercel/
+├── api/index.py            # Adaptador Mangum para Vercel
+├── app/
+│   ├── main.py             # App FastAPI
+│   ├── models/user.py
+│   ├── routes/users.py
+│   └── dependencies/
+│       └── database.py     # SQLite por DATABASE_URL
+├── tests/test_users_api.py
+├── pyproject.toml
+├── requirements.txt
+├── vercel.json
+├── .env.example
+└── README.md
+```

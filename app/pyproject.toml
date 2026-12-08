@@ -6,6 +6,7 @@ dependencies = [
     "fastapi",
     "sqlmodel",
     "mangum",
+    "uvicorn",
 ]
 
 [project.optional-dependencies]
