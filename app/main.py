@@ -3,6 +3,7 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI
 
 from dependencies.database import init_db
+from routes.pages import router as pages_router
 from routes.users import router as users_router
 
 
@@ -12,9 +13,6 @@ async def lifespan(app: FastAPI):
     yield
 
 app = FastAPI(lifespan=lifespan)
+app.include_router(pages_router)
 app.include_router(users_router)
-
-@app.get("/")
-async def root():
-    return {"message": "Hello World"}
 

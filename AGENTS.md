@@ -40,6 +40,16 @@ database file, and nothing the user did not ask for.
 - See the skill: `skills/functional-core-imperative-shell/SKILL.md`
   (58 concepts).
 
+## Templates
+
+- Jinja2 renders the pages, from `app/templates/`; the routes live in
+  `app/routes/pages.py`.
+- `GET /` is the welcome page: it shows the stack (backend and frontend
+  libraries) Django-style, with the four frontend libraries loaded from
+  their CDNs and each driving one visible effect.
+- The frontend versions are pinned in `app/routes/pages.py`; the backend
+  versions are read from the installed packages at runtime.
+
 ## MCP servers
 
 - Four servers, in the versioned `.vscode/cline_mcp_settings.json`,

@@ -36,7 +36,10 @@ def client():
 def test_root(client):
     response = client.get("/")
     assert response.status_code == 200
-    assert response.json() == {"message": "Hello World"}
+    assert "text/html" in response.headers["content-type"]
+    assert "FastVercel" in response.text
+    assert "GSAP" in response.text
+    assert "FastAPI" in response.text
 
 
 def test_create_user(client):
