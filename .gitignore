@@ -5,4 +5,6 @@ __pycache__/
 *.pyd
 *.db
 .venv/
+# Agent skills instaladas (se restauran con `npx skills install`).
+.agents/
 

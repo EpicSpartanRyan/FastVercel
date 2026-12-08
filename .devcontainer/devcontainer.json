@@ -8,7 +8,11 @@
 	// Features to add to the dev container. More info: https://containers.dev/features.
 	"features": {
 		"ghcr.io/devcontainers-extra/features/starship:1": {},
-		"ghcr.io/jsburckhardt/devcontainer-features/uv:1": {}
+		"ghcr.io/jsburckhardt/devcontainer-features/uv:1": {},
+		// Node 22: lo necesitan `npx skills install` y el servidor MCP de Blackbox.
+		"ghcr.io/devcontainers/features/node:1": {
+			"version": "22"
+		}
 	},
 
 	// Configure tool-specific properties.
@@ -34,6 +38,7 @@
 				"ms-ossdata.vscode-pgsql",
 				"astral-sh.ty",
 				"saoudrizwan.claude-dev",
+				"akash-cx.blackbox-debug",
 				"ms-azuretools.vscode-containers",
 				"ms-azuretools.vscode-docker",
 				"docker.docker",
