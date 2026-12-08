@@ -1,10 +1,12 @@
 import os
 from contextlib import contextmanager
 from typing import Annotated
+
 from fastapi import Depends
 from sqlmodel import Session, SQLModel, create_engine
 
-from models.user import User
+# Se importa por su efecto: registra el modelo en SQLModel.metadata para create_all().
+from models.user import User  # noqa: F401
 
 DATABASE_URL = os.getenv("DATABASE_URL", "sqlite:///./fastvercel.db")
 _engine = None

@@ -1,7 +1,10 @@
 from contextlib import asynccontextmanager
+
 from fastapi import FastAPI
-from routes.users import router as users_router
+
 from dependencies.database import init_db
+from routes.users import router as users_router
+
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):

@@ -21,6 +21,10 @@
 		"vscode": {
 			"settings": {
 				"python.defaultInterpreterPath": "${workspaceFolder}/app/.venv/bin/python",
+				// Para que Pylance (si está presente) resuelva `main` y `dependencies.*` desde app/.
+				"python.analysis.extraPaths": [
+					"${workspaceFolder}/app"
+				],
 				"python.testing.pytestEnabled": true,
 				"python.testing.pytestArgs": [
 					"tests"
