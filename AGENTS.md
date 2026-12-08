@@ -52,7 +52,12 @@ database file, and nothing the user did not ask for.
   `#9D4E5E` / `#C98A96` / `#332326`; dark: violet `#0B0A14` / `#1C1A2E` /
   `#8B7CF6` / `#5B5BD6` / `#EDEDF7`), a toggle in the top bar that shows
   the active mode and persists it in `localStorage`, and FastAPI Cloud /
-  Vercel deploy buttons below the stack.
+  Vercel deploy buttons below the stack. Backend and Frontend sit side
+  by side in two columns (one column on narrow screens); every stack
+  card links to its library's GitHub repo (the `repo` field in
+  `app/routes/pages.py`); the Lottie check is recolored to the active
+  theme (greens to primary, orange stars to secondary) and plays once,
+  replaying on theme change.
 - The frontend versions are pinned in `app/routes/pages.py`; the backend
   versions are read from the installed packages at runtime.
 - htmx (2.0.11, CDN) drives the interactive users demo at `GET /usuarios`:
