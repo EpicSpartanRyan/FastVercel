@@ -65,6 +65,31 @@ database file, and nothing the user did not ask for.
   `app/templates/usuarios.html` plus the `_user_row*.html` partials. The
   JSON API at `/users` is a separate presentation over the same store.
 
+## Auth
+
+- Social login (Google, Facebook) + JWT, in `app/core/auth.py` (pure:
+  claims, expiry, profile mapping, state check; the `TokenService` and
+  `OAuthProvider` ports), `app/services/tokens.py` (python-jose HS256),
+  `app/services/oauth_providers.py` (Authlib adapter + provider registry),
+  `app/services/auth_graph.py` (composition root, built in `main.py` at
+  import time), `app/services/auth_users.py` (one-transaction link/create),
+  `app/dependencies/auth.py` (the `TokenServiceDep` / `ProvidersDep` /
+  `CurrentUserDep` seams) and `app/routes/auth.py` (`/auth/login`,
+  `/auth/callback`, `/auth/me`, `/auth/logout`). Full setup in
+  `AUTH_SETUP.md`.
+- The token service receives its secret by constructor; the OAuth clients
+  arrive injected and are never built inside a handler. A provider is a
+  config entry, not code.
+- Access tokens live 60 minutes; no refresh tokens in v1. The session
+  travels in the httpOnly `fastvercel_session` cookie, with the
+  `Authorization: Bearer` header as fallback.
+- The `users` table carries nullable `provider` and `provider_subject`;
+  `init_db()` adds the columns to an existing dev database. Password
+  handling is untouched: social accounts store a random placeholder
+  password, and the app has no password-login route.
+- Without `FASTVERCEL_JWT_SECRET`, auth stays off and the auth routes
+  answer 503/404; the rest of the app works as before.
+
 ## MCP servers
 
 - Four servers, in the versioned `.vscode/cline_mcp_settings.json`,
