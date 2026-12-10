@@ -92,9 +92,10 @@ database file, and nothing the user did not ask for.
 
 ## MCP servers
 
-- Four servers, in the versioned `.vscode/cline_mcp_settings.json`,
+- Five servers, in the versioned `.vscode/cline_mcp_settings.json`,
   installed by the "MCP: Install Servers" task (it copies the file to
-  `~/.cline/data/settings/` only when the destination does not exist).
+  `~/.cline/data/settings/` only when the destination does not exist —
+  so an existing install needs a new server added manually).
 - `blackbox`: diagnostics and debugging. The extension
   (`akash-cx.blackbox-debug`) keeps a launcher at
   `~/.blackbox/blackbox-mcp.js` once it has run in a window — the MCP
@@ -103,8 +104,91 @@ database file, and nothing the user did not ask for.
 - `code-review-graph`: the code graph — minimal context, callers, impact
   radius, change detection.
 - `semble`: semantic code search.
+- `docs-rag`: the docs RAG — `query_docs` + `get_doc` (see "Docs (RAG)"
+  below). Read-only, stdio, `.rag/query-rag-mcp.py` under the RAG venv
+  python (`/home/vscode/.fastvercel-rag/venv/bin/python`).
 - DebugMCP is deliberately absent: the user dropped it (it always reported
   errors). Blackbox covers diagnostics and debugging.
+
+## Docs (RAG)
+
+- Answer FastAPI, SQLModel, and 21-library questions from the docs RAG in
+  Qdrant. Query it first, before writing code with those libraries, and
+  ground every answer in the returned hits. See `.clinerules/rag.md`.
+- Web search comes second: for FastAPI, SQLModel, and indexed-source
+  questions, check the RAG first (`query_docs`, then `get_doc` with
+  `offset` paging) — empty RAG means web time. For questions outside
+  the indexed docs, go straight to the web.
+- Scope boundary: the RAG holds framework and library documentation,
+  and that alone (FastAPI docs, Vercel docs, the 21 pinned libraries).
+  The project's own code, files, routes, and identifiers live outside
+  the collection. Query the RAG with framework concepts only. For the
+  project's own code, read the repo files directly (or grep the repo).
+  To learn how a framework concept works, query the RAG with the
+  framework concept, using the framework's own names for it.
+- A `query_docs` call with zero useful hits gets one reformulation,
+  toward the framework/library concept. After that, read the repo
+  code.
+- Build it with the reproducible script:
+  `bash .rag/build-rag.sh` (or the "RAG: Build" task, which
+  runs right after "Skills and MCP Servers: Install" in the first-time
+  setup sequence).
+- `query_docs` searches hybrid: dense vectors + BM25 on the `text`
+  payload, fused with RRF — exact class/API names now match. Measure
+  it with `python .rag/eval-rag-hybrid.py --mode both` (20 queries:
+  10 exact-name, 10 semantic; Recall@10/MRR dense vs hybrid).
+- Vectors are stored int8-quantized (Scalar, quantile 0.99,
+  always_ram) with rescore in the query path (oversampling 2.0,
+  hnsw_ef 128) — Recall@10 stays ~1.00 while RAM drops 4x. Re-run
+  `python .rag/eval-rag-hybrid.py --mode both` after enabling it on
+  the live collection to confirm the recall holds.
+- The script downloads a pinned Qdrant 1.20.2 binary
+  (sha256-verified), starts it as a warm server on
+  http://localhost:6333, downloads the FastAPI docs plus the 21
+  libraries at pinned commits (anime.js, Motion, Vercel and Semgrep
+  pages are fetched from their doc sites instead — see
+  `.rag/docs/sources.json`), stages only .md/.rst/.txt files,
+  chunks them, embeds them with Ollama (`nomic-embed-text`,
+  768-dim, GPU) and upserts them into the `fastvercel-docs`
+  collection, one source at a time.
+- Qdrant storage lives at `.rag/docs/qdrant/` (gitignored, never
+  committed). The staged docs live at `.rag/docs/sources/`
+  (committed — commit them after the build; they are the `get_doc`
+  source). A plain run recreates the collection first (fresh
+  deterministic build, no partial state); pass `--resume` to keep the
+  existing collection and skip sources already done, or
+  `--only <slug>` to re-ingest a single source.
+- Ingest prints live progress to the terminal and the log
+  (chunks embedded / total + elapsed, at most one line every 5s) —
+  embedding a big source like fastapi takes a while; that is
+  normal, not a hang.
+- Python deps (`qdrant-client`, `mcp`) live in a uv-managed venv at
+  `$HOME/.fastvercel-rag/venv`. uv comes from the devcontainer
+  feature (`ghcr.io/jsburckhardt/devcontainer-features/uv:1`); the
+  script requires it and does not install it — if uv
+  is missing, rebuild the devcontainer and re-run the build.
+- Qdrant stays running after the build — queries hit the warm
+  server (~0.1s). Stop it with
+  `kill $(cat $HOME/.fastvercel-rag/qdrant.pid)` (only if the
+  script started it; if a Qdrant was already listening on 6333
+  the script leaves it alone).
+- Do not assume the collection exists — it is only built after
+  running the script; if a query finds nothing, say so instead
+  of guessing APIs. Query it with
+  `$HOME/.fastvercel-rag/venv/bin/python .rag/query-rag.py "<question>"` (Ollama embeddings)
+  or with the `query_docs` tool of the `docs-rag` MCP server
+  (`.rag/query-rag-mcp.py`, stdio, read-only). The server is
+  installed by the "MCP: Install Servers" task, next to the other
+  servers — but that task only copies the settings when the
+  destination does not exist yet, so an existing install needs the
+  `docs-rag` entry added to
+  `~/.cline/data/settings/cline_mcp_settings.json` manually.
+  The same server's `get_doc` tool returns one source document (source +
+  file from a `query_docs` hit), read from `.rag/docs/sources/`,
+  in ~12000-character pages — pass `offset` to keep reading past the
+  first page.
+- It ends with three verification searches (FastAPI POST endpoint
+  with a Pydantic model, SQLModel session select, Mangum lifespan).
 
 ## Diagnostics and debugging
 

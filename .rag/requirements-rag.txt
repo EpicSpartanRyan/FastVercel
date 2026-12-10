@@ -1,0 +1,8 @@
+# Python deps for the docs RAG (installed by .rag/build-rag.sh into the
+# uv-managed venv at $HOME/.fastvercel-rag/venv).
+# qdrant-client: Qdrant HTTP client (ingest + query helpers).
+# mcp: the MCP server (.rag/query-rag-mcp.py).
+# The RAG_EMBEDDER=onnx test path additionally installs onnxruntime,
+# tokenizers and numpy (see .rag/rag_embed.py).
+qdrant-client
+mcp

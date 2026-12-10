@@ -16,4 +16,8 @@ __pycache__/
 # El .env real (con secretos) se crea desde .env.template con la tarea
 # "Templates: Instantiate" y nunca va al repo.
 .env
+# Docs RAG: Qdrant storage is binary runtime state (rebuilt by
+# .rag/build-rag.sh), never committed. The staged docs
+# (.rag/docs/sources/) ARE committed.
+.rag/docs/qdrant/
 

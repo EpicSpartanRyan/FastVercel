@@ -1,0 +1,418 @@
+{
+    "collection": "fastvercel-docs",
+    "excluded": [
+        {
+            "name": "GSAP",
+            "reason": "gsap.com/docs pages are client-rendered \u2014 curl returns ~81 bytes / 12 words of text \u2014 and the greensock/GSAP repo has no docs/ folder (top level: dist, esm, src, types, README). The 8 GSAP skills (gsap-core, gsap-timeline, gsap-scrolltrigger, gsap-plugins, gsap-utils, gsap-react, gsap-performance, gsap-frameworks, from greensock/gsap-skills) are already installed in this repo and cover GSAP for the agent.",
+            "slug": "gsap",
+            "version": "3.15.1"
+        }
+    ],
+    "note": "Single source of truth for the FastVercel docs RAG. .rag/build-rag.sh reads this file (via .rag/rag_sources.py) \u2014 do not hardcode sources in the script. 'ref' is the tag matching the version pinned in requirements.txt (backend) or app/routes/pages.py (frontend); 'sha' is the dereferenced commit for that tag, verified with `git ls-remote`. 'paths' are repo-relative dirs/files staged into .rag/docs/sources/<slug>/ (only .md/.rst/.txt, .rst copied as .txt). 'fetches' are web pages fetched with fetch_text (HTML) or fetch_md (raw Markdown). GSAP is excluded \u2014 see 'excluded' below.",
+    "sources": [
+        {
+            "kind": "clone",
+            "license": "MIT",
+            "name": "FastAPI",
+            "paths": [
+                "docs/en"
+            ],
+            "ref": "0.166.0",
+            "repo": "https://github.com/tiangolo/fastapi.git",
+            "sha": "23f37aecf66e23d027c0603f9f04b40a400b9f1b",
+            "slug": "fastapi",
+            "version": "0.166.0"
+        },
+        {
+            "kind": "clone",
+            "license": "MIT",
+            "name": "SQLModel",
+            "paths": [
+                "docs"
+            ],
+            "ref": "0.0.50",
+            "repo": "https://github.com/tiangolo/sqlmodel.git",
+            "sha": "273cb2e40e15628ef3d576679ff7289176c16265",
+            "slug": "sqlmodel",
+            "version": "0.0.50"
+        },
+        {
+            "kind": "clone",
+            "license": "MIT",
+            "name": "SQLAlchemy",
+            "paths": [
+                "doc/build"
+            ],
+            "ref": "rel_2_1_10",
+            "repo": "https://github.com/sqlalchemy/sqlalchemy.git",
+            "sha": "9de1418ad98e401c64806a0c206d08846b8a2a88",
+            "slug": "sqlalchemy",
+            "version": "2.1.10"
+        },
+        {
+            "kind": "clone",
+            "license": "MIT",
+            "name": "Pydantic",
+            "paths": [
+                "docs"
+            ],
+            "ref": "v2.14.4",
+            "repo": "https://github.com/pydantic/pydantic.git",
+            "sha": "1642a816171707dd8c58da6fff8061a59348402c",
+            "slug": "pydantic",
+            "version": "2.14.4"
+        },
+        {
+            "kind": "clone",
+            "license": "BSD-3-Clause",
+            "name": "Starlette",
+            "paths": [
+                "docs"
+            ],
+            "ref": "1.10.0",
+            "repo": "https://github.com/encode/starlette.git",
+            "sha": "8aa828ceaff764a2e57932fb42fdf105a47c4c83",
+            "slug": "starlette",
+            "version": "1.10.0"
+        },
+        {
+            "kind": "clone",
+            "license": "MIT",
+            "name": "Mangum",
+            "paths": [
+                "docs",
+                "README.md"
+            ],
+            "ref": "0.22.0",
+            "repo": "https://github.com/Kludex/mangum.git",
+            "sha": "042ac4442060f4634ff161a1a40816f4aeec242e",
+            "slug": "mangum",
+            "version": "0.22.0"
+        },
+        {
+            "kind": "clone",
+            "license": "BSD-3-Clause",
+            "name": "Uvicorn",
+            "paths": [
+                "docs",
+                "README.md"
+            ],
+            "ref": "0.56.0",
+            "repo": "https://github.com/Kludex/uvicorn.git",
+            "sha": "f2f65902f0b8780bb9e404fb1998a47bc47c64c8",
+            "slug": "uvicorn",
+            "version": "0.56.0"
+        },
+        {
+            "kind": "clone",
+            "license": "BSD-3-Clause",
+            "name": "Jinja2",
+            "paths": [
+                "docs"
+            ],
+            "ref": "3.1.6",
+            "repo": "https://github.com/pallets/jinja.git",
+            "sha": "15206881c006c79667fe5154fe80c01c65410679",
+            "slug": "jinja",
+            "version": "3.1.6"
+        },
+        {
+            "kind": "clone",
+            "license": "Apache-2.0",
+            "name": "python-multipart",
+            "paths": [
+                "docs",
+                "README.md"
+            ],
+            "ref": "0.0.34",
+            "repo": "https://github.com/Kludex/python-multipart.git",
+            "sha": "c511ff0a76fa4dd4282b00730b92ac9708a81314",
+            "slug": "python-multipart",
+            "version": "0.0.34"
+        },
+        {
+            "kind": "clone",
+            "license": "MIT",
+            "name": "python-jose",
+            "paths": [
+                "docs",
+                "README.rst"
+            ],
+            "ref": "3.5.0",
+            "repo": "https://github.com/mpdavis/python-jose.git",
+            "sha": "018b310ddb8b50dcfd09a0c152117835a21dd656",
+            "slug": "python-jose",
+            "version": "3.5.0"
+        },
+        {
+            "kind": "clone",
+            "license": "BSD-3-Clause",
+            "name": "Authlib",
+            "paths": [
+                "docs"
+            ],
+            "ref": "v1.9.11",
+            "repo": "https://github.com/authlib/authlib.git",
+            "sha": "9e8ec0f504b02c5f27f599f83da5438409176369",
+            "slug": "authlib",
+            "version": "1.9.11"
+        },
+        {
+            "kind": "clone",
+            "license": "BSD-3-Clause",
+            "name": "httpx2",
+            "note": "httpx2, NOT httpx: the repo's dev extra is httpx2 2.18.1 (Starlette 1.10 requires it for the TestClient). httpx2 is the Pydantic team's fork/successor of httpx with the same API; its repo carries a docs/ folder, so it is pinned directly.",
+            "paths": [
+                "docs"
+            ],
+            "ref": "v2.18.1",
+            "repo": "https://github.com/pydantic/httpx2.git",
+            "sha": "8b4d3d623c1f671eb928803a21b7fb0e6ccca1e0",
+            "slug": "httpx2",
+            "version": "2.18.1"
+        },
+        {
+            "kind": "clone",
+            "license": "MIT",
+            "name": "pytest",
+            "paths": [
+                "doc/en"
+            ],
+            "ref": "9.2.0",
+            "repo": "https://github.com/pytest-dev/pytest.git",
+            "sha": "ae1d0ff57b8bd4252da9ade7353523ac0ac73281",
+            "slug": "pytest",
+            "version": "9.2.0"
+        },
+        {
+            "kind": "clone",
+            "license": "Apache-2.0",
+            "name": "testcontainers-python",
+            "paths": [
+                "docs",
+                "README.md"
+            ],
+            "ref": "testcontainers-v4.15.0",
+            "repo": "https://github.com/testcontainers/testcontainers-python.git",
+            "sha": "04267b35bdcf79ee9d2efbfdd61b2512dab0bdac",
+            "slug": "testcontainers-python",
+            "version": "4.15.0"
+        },
+        {
+            "kind": "clone",
+            "license": "MIT",
+            "name": "ty",
+            "paths": [
+                "docs"
+            ],
+            "ref": "1.3.0",
+            "repo": "https://github.com/astral-sh/ty.git",
+            "sha": "03388ac37ef66100169b4e0cefa78e46aa71efbe",
+            "slug": "ty",
+            "version": "1.3.0"
+        },
+        {
+            "kind": "clone",
+            "license": "MIT",
+            "name": "Ruff",
+            "note": "0.17.6 was the latest tag at verification time (the GitHub API releases/latest endpoint was rate-limited; the tag was verified with git ls-remote).",
+            "paths": [
+                "docs"
+            ],
+            "ref": "0.17.6",
+            "repo": "https://github.com/astral-sh/ruff.git",
+            "sha": "a7ba68b4919e56b6af949a42b2da38fe4eec67a9",
+            "slug": "ruff",
+            "version": "0.17.6"
+        },
+        {
+            "kind": "clone",
+            "license": "MIT OR Apache-2.0",
+            "name": "uv",
+            "note": "0.13.13 was the latest tag at verification time.",
+            "paths": [
+                "docs"
+            ],
+            "ref": "0.13.13",
+            "repo": "https://github.com/astral-sh/uv.git",
+            "sha": "f213d1e48907decaf429002021f5f8a0c282c074",
+            "slug": "uv",
+            "version": "0.13.13"
+        },
+        {
+            "fetches": [
+                {
+                    "file": "documentation.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/"
+                },
+                {
+                    "file": "animation.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation"
+                },
+                {
+                    "file": "timeline.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline"
+                },
+                {
+                    "file": "stagger.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/stagger"
+                },
+                {
+                    "file": "easing.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/easing"
+                },
+                {
+                    "file": "utils.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utils"
+                }
+            ],
+            "kind": "fetch",
+            "license": "MIT",
+            "name": "anime.js",
+            "note": "The anime repo has no docs/ folder \u2014 the docs live on animejs.com. The landing page and /animation were verified fetchable (6004 and 7435 bytes of text); the other pages follow the same URL pattern and are skipped with a warning if they 404.",
+            "ref": "v4.5.0",
+            "repo": "https://github.com/juliangarnier/anime.git",
+            "sha": "2c9cf8ea00329f6768c7d7902252ed977d75ce42",
+            "slug": "anime",
+            "version": "4.5.0"
+        },
+        {
+            "fetches": [
+                {
+                    "file": "docs.txt",
+                    "format": "html",
+                    "url": "https://motion.dev/docs"
+                },
+                {
+                    "file": "animate.txt",
+                    "format": "html",
+                    "url": "https://motion.dev/docs/animate"
+                },
+                {
+                    "file": "timeline.txt",
+                    "format": "html",
+                    "url": "https://motion.dev/docs/timeline"
+                },
+                {
+                    "file": "scroll.txt",
+                    "format": "html",
+                    "url": "https://motion.dev/docs/scroll"
+                },
+                {
+                    "file": "gestures.txt",
+                    "format": "html",
+                    "url": "https://motion.dev/docs/gestures"
+                },
+                {
+                    "file": "layout-animations.txt",
+                    "format": "html",
+                    "url": "https://motion.dev/docs/layout-animations"
+                }
+            ],
+            "kind": "fetch",
+            "license": "MIT",
+            "name": "Motion",
+            "note": "The motion repo has no docs/ folder (only READMEs) \u2014 the docs live on motion.dev. /docs and /docs/animate were verified fetchable (2838 and 18333 bytes of text); the other pages follow the same URL pattern and are skipped with a warning if they 404.",
+            "ref": "v15.0.1",
+            "repo": "https://github.com/motiondivision/motion.git",
+            "sha": "00dc9a024f3793fdd8f1d7b377cf61d0fd274db4",
+            "slug": "motion",
+            "version": "15.0.1"
+        },
+        {
+            "kind": "clone",
+            "license": "MIT",
+            "name": "lottie-web",
+            "note": "The repo's docs/ holds only a json/ subdir of schemas, no prose \u2014 the README is the staged doc.",
+            "paths": [
+                "README.md"
+            ],
+            "ref": "v5.13.0",
+            "repo": "https://github.com/airbnb/lottie-web.git",
+            "sha": "bede03d25d232826e0c9dca1733d542d8a7754fb",
+            "slug": "lottie-web",
+            "version": "5.13.0"
+        },
+        {
+            "kind": "clone",
+            "license": "BSD-2-Clause",
+            "name": "htmx",
+            "paths": [
+                "www/content"
+            ],
+            "ref": "v2.0.11",
+            "repo": "https://github.com/bigskysoftware/htmx.git",
+            "sha": "fa978b24e75fb03c137bf2cdae4fef0e711cf8a1",
+            "slug": "htmx",
+            "version": "2.0.11"
+        },
+        {
+            "fetches": [
+                {
+                    "file": "python.md",
+                    "format": "md",
+                    "url": "https://vercel.com/docs/functions/serverless-functions/runtimes/python.md"
+                },
+                {
+                    "file": "fastapi.md",
+                    "format": "md",
+                    "url": "https://vercel.com/docs/frameworks/backend/fastapi.md"
+                },
+                {
+                    "file": "runtimes.md",
+                    "format": "md",
+                    "url": "https://vercel.com/docs/functions/serverless-functions/runtimes.md"
+                },
+                {
+                    "file": "serverless-functions.md",
+                    "format": "md",
+                    "url": "https://vercel.com/docs/functions/serverless-functions.md"
+                },
+                {
+                    "file": "project-configuration.md",
+                    "format": "md",
+                    "url": "https://vercel.com/docs/projects/project-configuration.md"
+                }
+            ],
+            "kind": "fetch_md",
+            "license": "Vercel documentation (proprietary; fetched for local RAG use)",
+            "name": "Vercel",
+            "note": "No public docs repo (github.com/vercel/docs does not exist). Plain curl to vercel.com/docs is bot-blocked, but appending .md returns clean Markdown \u2014 verified live for the Python runtime page (10129 bytes) and the FastAPI guide (16808 bytes). The other pages follow the same .md pattern and are skipped with a warning if they fail.",
+            "slug": "vercel",
+            "version": null
+        },
+        {
+            "fetches": [
+                {
+                    "file": "getting-started.txt",
+                    "format": "html",
+                    "url": "https://semgrep.dev/docs/getting-started/"
+                },
+                {
+                    "file": "writing-rules.txt",
+                    "format": "html",
+                    "url": "https://semgrep.dev/docs/writing-rules/"
+                }
+            ],
+            "kind": "mixed",
+            "license": "LGPL-2.1",
+            "name": "Semgrep",
+            "note": "1.189.0 was the latest tag by version sort at verification time. The repo is a monorepo \u2014 the clone uses sparse checkout limited to the staged paths, so it stays small. /docs/cli-reference/ is deliberately skipped: ~698 KB of auto-generated reference (~350 chunks for one page). /docs/semgrep-mcp/ 404s.",
+            "paths": [
+                "README.md"
+            ],
+            "ref": "v1.189.0",
+            "repo": "https://github.com/semgrep/semgrep.git",
+            "sha": "aa20ece06c260b325a7c0657bd6da380d87b1711",
+            "slug": "semgrep",
+            "version": "1.189.0"
+        }
+    ],
+    "version": 1
+}

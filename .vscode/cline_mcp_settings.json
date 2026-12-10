@@ -28,6 +28,18 @@
       "disabled": false,
       "timeout": 300
     },
+    "docs-rag": {
+      "args": [
+        "/workspaces/FastVercel/.rag/query-rag-mcp.py"
+      ],
+      "autoApprove": [
+        "query_docs",
+        "get_doc"
+      ],
+      "command": "/home/vscode/.fastvercel-rag/venv/bin/python",
+      "disabled": false,
+      "timeout": 300
+    },
     "semble": {
       "args": [
         "--from",

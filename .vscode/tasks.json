@@ -1,4 +1,11 @@
 {
+  "inputs": [
+    {
+      "description": "Question for the docs RAG",
+      "id": "ragQuery",
+      "type": "promptString"
+    }
+  ],
   "tasks": [
     {
       "command": "app/.venv/bin/python -m pytest tests/ -v",
@@ -56,6 +63,45 @@
       "type": "shell"
     },
     {
+      "command": "bash ${workspaceFolder}/.rag/build-rag.sh",
+      "label": "RAG: Build",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "presentation": {
+        "panel": "shared",
+        "reveal": "always"
+      },
+      "problemMatcher": [],
+      "type": "shell"
+    },
+    {
+      "command": "set -Eeuo pipefail; if curl -fsS --max-time 3 http://localhost:6333/readyz >/dev/null 2>&1; then echo \"Qdrant already listening on http://localhost:6333\"; else QDRANT__STORAGE__STORAGE_PATH=\"${workspaceFolder}/.rag/docs/qdrant\" nohup \"$HOME/.fastvercel-rag/bin/qdrant\" > \"$HOME/.fastvercel-rag/logs/qdrant.log\" 2>&1 & echo $! > \"$HOME/.fastvercel-rag/qdrant.pid\"; for i in $(seq 1 60); do curl -fsS --max-time 3 http://localhost:6333/readyz >/dev/null 2>&1 && { echo \"Qdrant up at http://localhost:6333\"; exit 0; }; sleep 1; done; echo \"Qdrant did not become ready (see $HOME/.fastvercel-rag/logs/qdrant.log)\"; exit 1; fi",
+      "label": "RAG: Start Qdrant",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "presentation": {
+        "panel": "shared",
+        "reveal": "always"
+      },
+      "problemMatcher": [],
+      "type": "shell"
+    },
+    {
+      "command": "$HOME/.fastvercel-rag/venv/bin/python ${workspaceFolder}/.rag/query-rag.py \"${input:ragQuery}\"",
+      "label": "RAG: Query",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "presentation": {
+        "panel": "shared",
+        "reveal": "always"
+      },
+      "problemMatcher": [],
+      "type": "shell"
+    },
+    {
       "args": [
         "-c",
         "set -Eeuo pipefail; DEST=\"$HOME/.cline/data/settings/cline_mcp_settings.json\"; if [ ! -f \"$DEST\" ]; then mkdir -p \"$(dirname \"$DEST\")\"; cp \"${workspaceFolder}/.vscode/cline_mcp_settings.json\" \"$DEST\"; echo \"Installed cline_mcp_settings.json to $DEST\"; else echo \"cline_mcp_settings.json already exists at $DEST - merge manually if needed\"; fi"
@@ -82,6 +128,7 @@
       "command": "echo 'FastVercel environment ready.'",
       "dependsOn": [
         "Skills and MCP Servers: Install",
+        "RAG: Build",
         "Templates: Instantiate",
         "FastVercel: Sync uv dependencies",
         "FastVercel: Test"

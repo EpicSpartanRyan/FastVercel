@@ -133,6 +133,20 @@
       "source": "freshtechbro/claudedesignskills",
       "sourceType": "github"
     },
+    "qdrant-clients-sdk": {
+      "commit": "256352348c5865de14a0763e3a62aeafa94565ec",
+      "computedHash": "aa29e2981ab1c69336182f1ea385b6547ff19065c1c8b60a1d85885bcf6279cb",
+      "skillPath": "skills/qdrant-clients-sdk/SKILL.md",
+      "source": "qdrant/skills",
+      "sourceType": "github"
+    },
+    "qdrant-deployment-options": {
+      "commit": "256352348c5865de14a0763e3a62aeafa94565ec",
+      "computedHash": "1f558c6eec118b4c488da2ba1640ad2a3e10bd555d66d93cdfb644c3c0292475",
+      "skillPath": "skills/qdrant-deployment-options/SKILL.md",
+      "source": "qdrant/skills",
+      "sourceType": "github"
+    },
     "safe-refactor": {
       "commit": "41d4d9afb04a62a4ced3285326998b44895493b1",
       "computedHash": "709db1dfde3fe3baa362ecdb3f1f3c0be27587358242737dfa4ca82a23744269",

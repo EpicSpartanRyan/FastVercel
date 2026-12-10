@@ -1,0 +1,3 @@
+# Marker file: the docs RAG scaffold for this repo is initialized
+# (see .rag/README.md). The Qdrant storage itself lives in
+# .rag/docs/qdrant/ (gitignored) and is created by .rag/build-rag.sh.
