@@ -41,7 +41,7 @@ jobs:
         working-directory: app
         env:
           VIRTUAL_ENV: ${{ github.workspace }}/app/.venv
-        run: .venv/bin/ty check
+        run: .venv/bin/ty check .
 
       # ruff is not a dev dependency; run it via uvx as in local verification.
       - name: Lint (ruff)
