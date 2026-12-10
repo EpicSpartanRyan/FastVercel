@@ -324,10 +324,11 @@ ingest_stage() {
   return 0
 }
 
-# --- HTML -> text: python3 stdlib if present (strips script/style, keeps
-# headings/paragraph breaks), plain sed fallback otherwise. No extra
-# dependency: the devcontainer has python3, but the script must not depend
-# on it.
+# --- HTML -> text: python3 stdlib if present (strips script/style, nav/aside
+# sidebars, keeps headings/paragraph breaks), plain sed fallback otherwise.
+# No extra dependency: the devcontainer has python3, but the script must not
+# depend on it. nav/aside are skipped with a depth counter so a docs sidebar
+# (same on every page) does not pollute the index with hundreds of copies.
 html_to_text() {
   if command -v python3 >/dev/null 2>&1; then
     python3 -c '
@@ -337,21 +338,21 @@ class T(HTMLParser):
     def __init__(self):
         super().__init__()
         self.out = []
-        self.skip = False
+        self.skip_depth = 0
     def handle_starttag(self, tag, attrs):
-        if tag in ("script", "style", "noscript"):
-            self.skip = True
-        elif tag in ("p", "div", "section", "article", "h1", "h2", "h3",
+        if tag in ("script", "style", "noscript", "nav", "aside"):
+            self.skip_depth += 1
+        elif not self.skip_depth and tag in ("p", "div", "section", "article", "h1", "h2", "h3",
                      "h4", "h5", "h6", "li", "tr", "pre", "br"):
             self.out.append("\n")
     def handle_endtag(self, tag):
-        if tag in ("script", "style", "noscript"):
-            self.skip = False
-        elif tag in ("p", "div", "section", "article", "h1", "h2", "h3",
+        if tag in ("script", "style", "noscript", "nav", "aside"):
+            self.skip_depth = max(0, self.skip_depth - 1)
+        elif not self.skip_depth and tag in ("p", "div", "section", "article", "h1", "h2", "h3",
                      "h4", "h5", "h6", "li", "tr", "pre"):
             self.out.append("\n")
     def handle_data(self, d):
-        if not self.skip:
+        if not self.skip_depth:
             self.out.append(d)
 p = T()
 p.feed(sys.stdin.read())

@@ -242,9 +242,194 @@
         {
             "fetches": [
                 {
-                    "file": "documentation.txt",
+                    "file": "getting-started.txt",
                     "format": "html",
-                    "url": "https://animejs.com/documentation/"
+                    "url": "https://animejs.com/documentation/getting-started"
+                },
+                {
+                    "file": "getting-started-installation.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/getting-started/installation"
+                },
+                {
+                    "file": "getting-started-module-imports.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/getting-started/module-imports"
+                },
+                {
+                    "file": "getting-started-using-with-vanilla-js.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/getting-started/using-with-vanilla-js"
+                },
+                {
+                    "file": "getting-started-using-with-react.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/getting-started/using-with-react"
+                },
+                {
+                    "file": "timer.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timer"
+                },
+                {
+                    "file": "timer-timer-playback-settings.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timer/timer-playback-settings"
+                },
+                {
+                    "file": "timer-timer-playback-settings-delay.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timer/timer-playback-settings/delay"
+                },
+                {
+                    "file": "timer-timer-playback-settings-duration.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timer/timer-playback-settings/duration"
+                },
+                {
+                    "file": "timer-timer-playback-settings-loop.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timer/timer-playback-settings/loop"
+                },
+                {
+                    "file": "timer-timer-playback-settings-playback-loopdelay.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timer/timer-playback-settings/playback-loopdelay"
+                },
+                {
+                    "file": "timer-timer-playback-settings-alternate.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timer/timer-playback-settings/alternate"
+                },
+                {
+                    "file": "timer-timer-playback-settings-reversed.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timer/timer-playback-settings/reversed"
+                },
+                {
+                    "file": "timer-timer-playback-settings-autoplay.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timer/timer-playback-settings/autoplay"
+                },
+                {
+                    "file": "timer-timer-playback-settings-framerate.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timer/timer-playback-settings/framerate"
+                },
+                {
+                    "file": "timer-timer-playback-settings-playbackrate.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timer/timer-playback-settings/playbackrate"
+                },
+                {
+                    "file": "timer-timer-playback-settings-muted.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timer/timer-playback-settings/muted"
+                },
+                {
+                    "file": "timer-timer-callbacks.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timer/timer-callbacks"
+                },
+                {
+                    "file": "timer-timer-callbacks-onbegin.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timer/timer-callbacks/onbegin"
+                },
+                {
+                    "file": "timer-timer-callbacks-oncomplete.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timer/timer-callbacks/oncomplete"
+                },
+                {
+                    "file": "timer-timer-callbacks-onupdate.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timer/timer-callbacks/onupdate"
+                },
+                {
+                    "file": "timer-timer-callbacks-onloop.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timer/timer-callbacks/onloop"
+                },
+                {
+                    "file": "timer-timer-callbacks-onpause.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timer/timer-callbacks/onpause"
+                },
+                {
+                    "file": "timer-timer-callbacks-then.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timer/timer-callbacks/then"
+                },
+                {
+                    "file": "timer-timer-methods.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timer/timer-methods"
+                },
+                {
+                    "file": "timer-timer-methods-play.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timer/timer-methods/play"
+                },
+                {
+                    "file": "timer-timer-methods-reverse.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timer/timer-methods/reverse"
+                },
+                {
+                    "file": "timer-timer-methods-pause.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timer/timer-methods/pause"
+                },
+                {
+                    "file": "timer-timer-methods-restart.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timer/timer-methods/restart"
+                },
+                {
+                    "file": "timer-timer-methods-alternate.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timer/timer-methods/alternate"
+                },
+                {
+                    "file": "timer-timer-methods-resume.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timer/timer-methods/resume"
+                },
+                {
+                    "file": "timer-timer-methods-complete.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timer/timer-methods/complete"
+                },
+                {
+                    "file": "timer-timer-methods-reset.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timer/timer-methods/reset"
+                },
+                {
+                    "file": "timer-timer-methods-cancel.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timer/timer-methods/cancel"
+                },
+                {
+                    "file": "timer-timer-methods-revert.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timer/timer-methods/revert"
+                },
+                {
+                    "file": "timer-timer-methods-seek.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timer/timer-methods/seek"
+                },
+                {
+                    "file": "timer-timer-methods-stretch.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timer/timer-methods/stretch"
+                },
+                {
+                    "file": "timer-timer-properties.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timer/timer-properties"
                 },
                 {
                     "file": "animation.txt",
@@ -252,35 +437,1930 @@
                     "url": "https://animejs.com/documentation/animation"
                 },
                 {
+                    "file": "animation-targets.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/targets"
+                },
+                {
+                    "file": "animation-targets-css-selector.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/targets/css-selector"
+                },
+                {
+                    "file": "animation-targets-dom-elements.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/targets/dom-elements"
+                },
+                {
+                    "file": "animation-targets-javascript-objects.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/targets/javascript-objects"
+                },
+                {
+                    "file": "animation-targets-array-of-targets.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/targets/array-of-targets"
+                },
+                {
+                    "file": "animation-animatable-properties.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animatable-properties"
+                },
+                {
+                    "file": "animation-animatable-properties-css-properties.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animatable-properties/css-properties"
+                },
+                {
+                    "file": "animation-animatable-properties-css-transforms.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animatable-properties/css-transforms"
+                },
+                {
+                    "file": "animation-animatable-properties-css-variables.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animatable-properties/css-variables"
+                },
+                {
+                    "file": "animation-animatable-properties-javascript-object-properties.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animatable-properties/javascript-object-properties"
+                },
+                {
+                    "file": "animation-animatable-properties-html-attributes.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animatable-properties/html-attributes"
+                },
+                {
+                    "file": "animation-animatable-properties-svg-attributes.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animatable-properties/svg-attributes"
+                },
+                {
+                    "file": "animation-tween-value-types.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/tween-value-types"
+                },
+                {
+                    "file": "animation-tween-value-types-numerical-value.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/tween-value-types/numerical-value"
+                },
+                {
+                    "file": "animation-tween-value-types-unit-conversion-value.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/tween-value-types/unit-conversion-value"
+                },
+                {
+                    "file": "animation-tween-value-types-relative-value.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/tween-value-types/relative-value"
+                },
+                {
+                    "file": "animation-tween-value-types-color-value.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/tween-value-types/color-value"
+                },
+                {
+                    "file": "animation-tween-value-types-color-function-value.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/tween-value-types/color-function-value"
+                },
+                {
+                    "file": "animation-tween-value-types-css-variable.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/tween-value-types/css-variable"
+                },
+                {
+                    "file": "animation-tween-value-types-function-based.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/tween-value-types/function-based"
+                },
+                {
+                    "file": "animation-tween-parameters.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/tween-parameters"
+                },
+                {
+                    "file": "animation-tween-parameters-to.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/tween-parameters/to"
+                },
+                {
+                    "file": "animation-tween-parameters-from.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/tween-parameters/from"
+                },
+                {
+                    "file": "animation-tween-parameters-delay.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/tween-parameters/delay"
+                },
+                {
+                    "file": "animation-tween-parameters-duration.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/tween-parameters/duration"
+                },
+                {
+                    "file": "animation-tween-parameters-ease.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/tween-parameters/ease"
+                },
+                {
+                    "file": "animation-tween-parameters-composition.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/tween-parameters/composition"
+                },
+                {
+                    "file": "animation-tween-parameters-modifier.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/tween-parameters/modifier"
+                },
+                {
+                    "file": "animation-keyframes.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/keyframes"
+                },
+                {
+                    "file": "animation-keyframes-tween-values-keyframes.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/keyframes/tween-values-keyframes"
+                },
+                {
+                    "file": "animation-keyframes-tween-parameters-keyframes.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/keyframes/tween-parameters-keyframes"
+                },
+                {
+                    "file": "animation-keyframes-duration-based-keyframes.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/keyframes/duration-based-keyframes"
+                },
+                {
+                    "file": "animation-keyframes-percentage-based-keyframes.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/keyframes/percentage-based-keyframes"
+                },
+                {
+                    "file": "animation-animation-playback-settings.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animation-playback-settings"
+                },
+                {
+                    "file": "animation-animation-playback-settings-delay.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animation-playback-settings/delay"
+                },
+                {
+                    "file": "animation-animation-playback-settings-duration.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animation-playback-settings/duration"
+                },
+                {
+                    "file": "animation-animation-playback-settings-loop.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animation-playback-settings/loop"
+                },
+                {
+                    "file": "animation-animation-playback-settings-playback-loopdelay.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animation-playback-settings/playback-loopdelay"
+                },
+                {
+                    "file": "animation-animation-playback-settings-alternate.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animation-playback-settings/alternate"
+                },
+                {
+                    "file": "animation-animation-playback-settings-reversed.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animation-playback-settings/reversed"
+                },
+                {
+                    "file": "animation-animation-playback-settings-autoplay.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animation-playback-settings/autoplay"
+                },
+                {
+                    "file": "animation-animation-playback-settings-framerate.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animation-playback-settings/framerate"
+                },
+                {
+                    "file": "animation-animation-playback-settings-playbackrate.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animation-playback-settings/playbackrate"
+                },
+                {
+                    "file": "animation-animation-playback-settings-playbackease.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animation-playback-settings/playbackease"
+                },
+                {
+                    "file": "animation-animation-playback-settings-persist.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animation-playback-settings/persist"
+                },
+                {
+                    "file": "animation-animation-playback-settings-muted.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animation-playback-settings/muted"
+                },
+                {
+                    "file": "animation-animation-callbacks.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animation-callbacks"
+                },
+                {
+                    "file": "animation-animation-callbacks-onbegin.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animation-callbacks/onbegin"
+                },
+                {
+                    "file": "animation-animation-callbacks-oncomplete.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animation-callbacks/oncomplete"
+                },
+                {
+                    "file": "animation-animation-callbacks-onbeforeupdate.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animation-callbacks/onbeforeupdate"
+                },
+                {
+                    "file": "animation-animation-callbacks-onupdate.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animation-callbacks/onupdate"
+                },
+                {
+                    "file": "animation-animation-callbacks-onrender.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animation-callbacks/onrender"
+                },
+                {
+                    "file": "animation-animation-callbacks-onloop.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animation-callbacks/onloop"
+                },
+                {
+                    "file": "animation-animation-callbacks-onpause.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animation-callbacks/onpause"
+                },
+                {
+                    "file": "animation-animation-callbacks-then.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animation-callbacks/then"
+                },
+                {
+                    "file": "animation-animation-methods.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animation-methods"
+                },
+                {
+                    "file": "animation-animation-methods-play.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animation-methods/play"
+                },
+                {
+                    "file": "animation-animation-methods-reverse.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animation-methods/reverse"
+                },
+                {
+                    "file": "animation-animation-methods-pause.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animation-methods/pause"
+                },
+                {
+                    "file": "animation-animation-methods-restart.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animation-methods/restart"
+                },
+                {
+                    "file": "animation-animation-methods-alternate.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animation-methods/alternate"
+                },
+                {
+                    "file": "animation-animation-methods-resume.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animation-methods/resume"
+                },
+                {
+                    "file": "animation-animation-methods-complete.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animation-methods/complete"
+                },
+                {
+                    "file": "animation-animation-methods-cancel.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animation-methods/cancel"
+                },
+                {
+                    "file": "animation-animation-methods-revert.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animation-methods/revert"
+                },
+                {
+                    "file": "animation-animation-methods-reset.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animation-methods/reset"
+                },
+                {
+                    "file": "animation-animation-methods-seek.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animation-methods/seek"
+                },
+                {
+                    "file": "animation-animation-methods-stretch.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animation-methods/stretch"
+                },
+                {
+                    "file": "animation-animation-methods-refresh.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animation-methods/refresh"
+                },
+                {
+                    "file": "animation-animation-properties.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animation/animation-properties"
+                },
+                {
                     "file": "timeline.txt",
                     "format": "html",
                     "url": "https://animejs.com/documentation/timeline"
                 },
                 {
-                    "file": "stagger.txt",
+                    "file": "timeline-add-timers.txt",
                     "format": "html",
-                    "url": "https://animejs.com/documentation/stagger"
+                    "url": "https://animejs.com/documentation/timeline/add-timers"
                 },
                 {
-                    "file": "easing.txt",
+                    "file": "timeline-add-animations.txt",
                     "format": "html",
-                    "url": "https://animejs.com/documentation/easing"
+                    "url": "https://animejs.com/documentation/timeline/add-animations"
                 },
                 {
-                    "file": "utils.txt",
+                    "file": "timeline-sync-waapi-animations.txt",
                     "format": "html",
-                    "url": "https://animejs.com/documentation/utils"
+                    "url": "https://animejs.com/documentation/timeline/sync-waapi-animations"
+                },
+                {
+                    "file": "timeline-sync-timelines.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/sync-timelines"
+                },
+                {
+                    "file": "timeline-call-functions.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/call-functions"
+                },
+                {
+                    "file": "timeline-time-position.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/time-position"
+                },
+                {
+                    "file": "timeline-timeline-playback-settings.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-playback-settings"
+                },
+                {
+                    "file": "timeline-timeline-playback-settings-defaults.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-playback-settings/defaults"
+                },
+                {
+                    "file": "timeline-timeline-playback-settings-delay.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-playback-settings/delay"
+                },
+                {
+                    "file": "timeline-timeline-playback-settings-loop.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-playback-settings/loop"
+                },
+                {
+                    "file": "timeline-timeline-playback-settings-playback-loopdelay.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-playback-settings/playback-loopdelay"
+                },
+                {
+                    "file": "timeline-timeline-playback-settings-alternate.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-playback-settings/alternate"
+                },
+                {
+                    "file": "timeline-timeline-playback-settings-reversed.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-playback-settings/reversed"
+                },
+                {
+                    "file": "timeline-timeline-playback-settings-autoplay.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-playback-settings/autoplay"
+                },
+                {
+                    "file": "timeline-timeline-playback-settings-framerate.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-playback-settings/framerate"
+                },
+                {
+                    "file": "timeline-timeline-playback-settings-playbackrate.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-playback-settings/playbackrate"
+                },
+                {
+                    "file": "timeline-timeline-playback-settings-playbackease.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-playback-settings/playbackease"
+                },
+                {
+                    "file": "timeline-timeline-playback-settings-muted.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-playback-settings/muted"
+                },
+                {
+                    "file": "timeline-timeline-callbacks.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-callbacks"
+                },
+                {
+                    "file": "timeline-timeline-callbacks-onbegin.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-callbacks/onbegin"
+                },
+                {
+                    "file": "timeline-timeline-callbacks-oncomplete.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-callbacks/oncomplete"
+                },
+                {
+                    "file": "timeline-timeline-callbacks-onbeforeupdate.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-callbacks/onbeforeupdate"
+                },
+                {
+                    "file": "timeline-timeline-callbacks-onupdate.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-callbacks/onupdate"
+                },
+                {
+                    "file": "timeline-timeline-callbacks-onrender.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-callbacks/onrender"
+                },
+                {
+                    "file": "timeline-timeline-callbacks-onloop.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-callbacks/onloop"
+                },
+                {
+                    "file": "timeline-timeline-callbacks-onpause.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-callbacks/onpause"
+                },
+                {
+                    "file": "timeline-timeline-callbacks-then.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-callbacks/then"
+                },
+                {
+                    "file": "timeline-timeline-methods.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-methods"
+                },
+                {
+                    "file": "timeline-timeline-methods-add.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-methods/add"
+                },
+                {
+                    "file": "timeline-timeline-methods-set.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-methods/set"
+                },
+                {
+                    "file": "timeline-timeline-methods-sync.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-methods/sync"
+                },
+                {
+                    "file": "timeline-timeline-methods-label.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-methods/label"
+                },
+                {
+                    "file": "timeline-timeline-methods-remove.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-methods/remove"
+                },
+                {
+                    "file": "timeline-timeline-methods-call.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-methods/call"
+                },
+                {
+                    "file": "timeline-timeline-methods-init.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-methods/init"
+                },
+                {
+                    "file": "timeline-timeline-methods-play.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-methods/play"
+                },
+                {
+                    "file": "timeline-timeline-methods-reset.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-methods/reset"
+                },
+                {
+                    "file": "timeline-timeline-methods-reverse.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-methods/reverse"
+                },
+                {
+                    "file": "timeline-timeline-methods-pause.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-methods/pause"
+                },
+                {
+                    "file": "timeline-timeline-methods-restart.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-methods/restart"
+                },
+                {
+                    "file": "timeline-timeline-methods-alternate.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-methods/alternate"
+                },
+                {
+                    "file": "timeline-timeline-methods-resume.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-methods/resume"
+                },
+                {
+                    "file": "timeline-timeline-methods-complete.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-methods/complete"
+                },
+                {
+                    "file": "timeline-timeline-methods-cancel.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-methods/cancel"
+                },
+                {
+                    "file": "timeline-timeline-methods-revert.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-methods/revert"
+                },
+                {
+                    "file": "timeline-timeline-methods-seek.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-methods/seek"
+                },
+                {
+                    "file": "timeline-timeline-methods-stretch.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-methods/stretch"
+                },
+                {
+                    "file": "timeline-timeline-methods-refresh.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-methods/refresh"
+                },
+                {
+                    "file": "timeline-timeline-properties.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/timeline/timeline-properties"
+                },
+                {
+                    "file": "animatable.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animatable"
+                },
+                {
+                    "file": "animatable-animatable-settings.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animatable/animatable-settings"
+                },
+                {
+                    "file": "animatable-animatable-settings-unit.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animatable/animatable-settings/unit"
+                },
+                {
+                    "file": "animatable-animatable-settings-duration.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animatable/animatable-settings/duration"
+                },
+                {
+                    "file": "animatable-animatable-settings-ease.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animatable/animatable-settings/ease"
+                },
+                {
+                    "file": "animatable-animatable-settings-modifier.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animatable/animatable-settings/modifier"
+                },
+                {
+                    "file": "animatable-animatable-methods.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animatable/animatable-methods"
+                },
+                {
+                    "file": "animatable-animatable-methods-getters.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animatable/animatable-methods/getters"
+                },
+                {
+                    "file": "animatable-animatable-methods-setters.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animatable/animatable-methods/setters"
+                },
+                {
+                    "file": "animatable-animatable-methods-revert.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animatable/animatable-methods/revert"
+                },
+                {
+                    "file": "animatable-animatable-properties.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/animatable/animatable-properties"
+                },
+                {
+                    "file": "draggable.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable"
+                },
+                {
+                    "file": "draggable-draggable-axes-parameters.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-axes-parameters"
+                },
+                {
+                    "file": "draggable-draggable-axes-parameters-x.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-axes-parameters/x"
+                },
+                {
+                    "file": "draggable-draggable-axes-parameters-y.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-axes-parameters/y"
+                },
+                {
+                    "file": "draggable-draggable-axes-parameters-snap.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-axes-parameters/snap"
+                },
+                {
+                    "file": "draggable-draggable-axes-parameters-modifier.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-axes-parameters/modifier"
+                },
+                {
+                    "file": "draggable-draggable-axes-parameters-mapto.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-axes-parameters/mapto"
+                },
+                {
+                    "file": "draggable-draggable-settings.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-settings"
+                },
+                {
+                    "file": "draggable-draggable-settings-trigger.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-settings/trigger"
+                },
+                {
+                    "file": "draggable-draggable-settings-container.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-settings/container"
+                },
+                {
+                    "file": "draggable-draggable-settings-containerpadding.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-settings/containerpadding"
+                },
+                {
+                    "file": "draggable-draggable-settings-containerfriction.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-settings/containerfriction"
+                },
+                {
+                    "file": "draggable-draggable-settings-releasecontainerfriction.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-settings/releasecontainerfriction"
+                },
+                {
+                    "file": "draggable-draggable-settings-releasemass.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-settings/releasemass"
+                },
+                {
+                    "file": "draggable-draggable-settings-releasestiffness.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-settings/releasestiffness"
+                },
+                {
+                    "file": "draggable-draggable-settings-releasedamping.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-settings/releasedamping"
+                },
+                {
+                    "file": "draggable-draggable-settings-velocitymultiplier.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-settings/velocitymultiplier"
+                },
+                {
+                    "file": "draggable-draggable-settings-minvelocity.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-settings/minvelocity"
+                },
+                {
+                    "file": "draggable-draggable-settings-maxvelocity.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-settings/maxvelocity"
+                },
+                {
+                    "file": "draggable-draggable-settings-releaseease.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-settings/releaseease"
+                },
+                {
+                    "file": "draggable-draggable-settings-dragspeed.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-settings/dragspeed"
+                },
+                {
+                    "file": "draggable-draggable-settings-dragthreshold.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-settings/dragthreshold"
+                },
+                {
+                    "file": "draggable-draggable-settings-scrollthreshold.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-settings/scrollthreshold"
+                },
+                {
+                    "file": "draggable-draggable-settings-scrollspeed.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-settings/scrollspeed"
+                },
+                {
+                    "file": "draggable-draggable-settings-cursor.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-settings/cursor"
+                },
+                {
+                    "file": "draggable-draggable-callbacks.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-callbacks"
+                },
+                {
+                    "file": "draggable-draggable-callbacks-ongrab.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-callbacks/ongrab"
+                },
+                {
+                    "file": "draggable-draggable-callbacks-ondrag.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-callbacks/ondrag"
+                },
+                {
+                    "file": "draggable-draggable-callbacks-onupdate.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-callbacks/onupdate"
+                },
+                {
+                    "file": "draggable-draggable-callbacks-onrelease.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-callbacks/onrelease"
+                },
+                {
+                    "file": "draggable-draggable-callbacks-onsnap.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-callbacks/onsnap"
+                },
+                {
+                    "file": "draggable-draggable-callbacks-onsettle.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-callbacks/onsettle"
+                },
+                {
+                    "file": "draggable-draggable-callbacks-onresize.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-callbacks/onresize"
+                },
+                {
+                    "file": "draggable-draggable-callbacks-onafterresize.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-callbacks/onafterresize"
+                },
+                {
+                    "file": "draggable-draggable-methods.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-methods"
+                },
+                {
+                    "file": "draggable-draggable-methods-disable.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-methods/disable"
+                },
+                {
+                    "file": "draggable-draggable-methods-enable.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-methods/enable"
+                },
+                {
+                    "file": "draggable-draggable-methods-setx.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-methods/setx"
+                },
+                {
+                    "file": "draggable-draggable-methods-sety.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-methods/sety"
+                },
+                {
+                    "file": "draggable-draggable-methods-animateinview.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-methods/animateinview"
+                },
+                {
+                    "file": "draggable-draggable-methods-scrollinview.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-methods/scrollinview"
+                },
+                {
+                    "file": "draggable-draggable-methods-stop.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-methods/stop"
+                },
+                {
+                    "file": "draggable-draggable-methods-reset.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-methods/reset"
+                },
+                {
+                    "file": "draggable-draggable-methods-revert.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-methods/revert"
+                },
+                {
+                    "file": "draggable-draggable-methods-refresh.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-methods/refresh"
+                },
+                {
+                    "file": "draggable-draggable-properties.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/draggable/draggable-properties"
+                },
+                {
+                    "file": "layout.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/layout"
+                },
+                {
+                    "file": "layout-usage.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/layout/usage"
+                },
+                {
+                    "file": "layout-usage-specifying-a-root.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/layout/usage/specifying-a-root"
+                },
+                {
+                    "file": "layout-usage-css-display-property-animation.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/layout/usage/css-display-property-animation"
+                },
+                {
+                    "file": "layout-usage-staggered-layout-animation.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/layout/usage/staggered-layout-animation"
+                },
+                {
+                    "file": "layout-usage-dom-order-change-animation.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/layout/usage/dom-order-change-animation"
+                },
+                {
+                    "file": "layout-usage-enter-layout-animation.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/layout/usage/enter-layout-animation"
+                },
+                {
+                    "file": "layout-usage-exit-layout-animation.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/layout/usage/exit-layout-animation"
+                },
+                {
+                    "file": "layout-usage-swap-parent-animation.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/layout/usage/swap-parent-animation"
+                },
+                {
+                    "file": "layout-usage-animate-modal-dialog.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/layout/usage/animate-modal-dialog"
+                },
+                {
+                    "file": "layout-layout-settings.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/layout/layout-settings"
+                },
+                {
+                    "file": "layout-layout-settings-children.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/layout/layout-settings/children"
+                },
+                {
+                    "file": "layout-layout-settings-delay.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/layout/layout-settings/delay"
+                },
+                {
+                    "file": "layout-layout-settings-duration.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/layout/layout-settings/duration"
+                },
+                {
+                    "file": "layout-layout-settings-ease.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/layout/layout-settings/ease"
+                },
+                {
+                    "file": "layout-layout-settings-properties.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/layout/layout-settings/properties"
+                },
+                {
+                    "file": "layout-states-parameters.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/layout/states-parameters"
+                },
+                {
+                    "file": "layout-states-parameters-enterfrom.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/layout/states-parameters/enterfrom"
+                },
+                {
+                    "file": "layout-states-parameters-leaveto.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/layout/states-parameters/leaveto"
+                },
+                {
+                    "file": "layout-states-parameters-swapat.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/layout/states-parameters/swapat"
+                },
+                {
+                    "file": "layout-layout-methods.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/layout/layout-methods"
+                },
+                {
+                    "file": "layout-layout-methods-record.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/layout/layout-methods/record"
+                },
+                {
+                    "file": "layout-layout-methods-animate.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/layout/layout-methods/animate"
+                },
+                {
+                    "file": "layout-layout-methods-update.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/layout/layout-methods/update"
+                },
+                {
+                    "file": "layout-layout-methods-revert.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/layout/layout-methods/revert"
+                },
+                {
+                    "file": "layout-layout-id.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/layout/layout-id"
+                },
+                {
+                    "file": "layout-layout-callbacks.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/layout/layout-callbacks"
+                },
+                {
+                    "file": "layout-layout-properties.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/layout/layout-properties"
+                },
+                {
+                    "file": "layout-common-gotchas.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/layout/common-gotchas"
+                },
+                {
+                    "file": "scope.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/scope"
+                },
+                {
+                    "file": "scope-add-constructor-function.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/scope/add-constructor-function"
+                },
+                {
+                    "file": "scope-register-method-function.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/scope/register-method-function"
+                },
+                {
+                    "file": "scope-scope-parameters.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/scope/scope-parameters"
+                },
+                {
+                    "file": "scope-scope-parameters-root.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/scope/scope-parameters/root"
+                },
+                {
+                    "file": "scope-scope-parameters-defaults.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/scope/scope-parameters/defaults"
+                },
+                {
+                    "file": "scope-scope-parameters-mediaqueries.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/scope/scope-parameters/mediaqueries"
+                },
+                {
+                    "file": "scope-scope-methods.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/scope/scope-methods"
+                },
+                {
+                    "file": "scope-scope-methods-add.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/scope/scope-methods/add"
+                },
+                {
+                    "file": "scope-scope-methods-addonce.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/scope/scope-methods/addonce"
+                },
+                {
+                    "file": "scope-scope-methods-keeptime.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/scope/scope-methods/keeptime"
+                },
+                {
+                    "file": "scope-scope-methods-revert.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/scope/scope-methods/revert"
+                },
+                {
+                    "file": "scope-scope-methods-refresh.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/scope/scope-methods/refresh"
+                },
+                {
+                    "file": "scope-scope-properties.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/scope/scope-properties"
+                },
+                {
+                    "file": "events.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/events"
+                },
+                {
+                    "file": "events-onscroll.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/events/onscroll"
+                },
+                {
+                    "file": "events-onscroll-scrollobserver-settings.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/events/onscroll/scrollobserver-settings"
+                },
+                {
+                    "file": "events-onscroll-scrollobserver-settings-container.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/events/onscroll/scrollobserver-settings/container"
+                },
+                {
+                    "file": "events-onscroll-scrollobserver-settings-target.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/events/onscroll/scrollobserver-settings/target"
+                },
+                {
+                    "file": "events-onscroll-scrollobserver-settings-debug.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/events/onscroll/scrollobserver-settings/debug"
+                },
+                {
+                    "file": "events-onscroll-scrollobserver-settings-axis.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/events/onscroll/scrollobserver-settings/axis"
+                },
+                {
+                    "file": "events-onscroll-scrollobserver-settings-repeat.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/events/onscroll/scrollobserver-settings/repeat"
+                },
+                {
+                    "file": "events-onscroll-scrollobserver-thresholds.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/events/onscroll/scrollobserver-thresholds"
+                },
+                {
+                    "file": "events-onscroll-scrollobserver-thresholds-numeric-values.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/events/onscroll/scrollobserver-thresholds/numeric-values"
+                },
+                {
+                    "file": "events-onscroll-scrollobserver-thresholds-positions-shorthands.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/events/onscroll/scrollobserver-thresholds/positions-shorthands"
+                },
+                {
+                    "file": "events-onscroll-scrollobserver-thresholds-relative-position-values.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/events/onscroll/scrollobserver-thresholds/relative-position-values"
+                },
+                {
+                    "file": "events-onscroll-scrollobserver-thresholds-min-max.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/events/onscroll/scrollobserver-thresholds/min-max"
+                },
+                {
+                    "file": "events-onscroll-scrollobserver-synchronisation-modes.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/events/onscroll/scrollobserver-synchronisation-modes"
+                },
+                {
+                    "file": "events-onscroll-scrollobserver-synchronisation-modes-method-names.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/events/onscroll/scrollobserver-synchronisation-modes/method-names"
+                },
+                {
+                    "file": "events-onscroll-scrollobserver-synchronisation-modes-playback-progress.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/events/onscroll/scrollobserver-synchronisation-modes/playback-progress"
+                },
+                {
+                    "file": "events-onscroll-scrollobserver-synchronisation-modes-smooth-scroll.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/events/onscroll/scrollobserver-synchronisation-modes/smooth-scroll"
+                },
+                {
+                    "file": "events-onscroll-scrollobserver-synchronisation-modes-eased-scroll.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/events/onscroll/scrollobserver-synchronisation-modes/eased-scroll"
+                },
+                {
+                    "file": "events-onscroll-scrollobserver-callbacks.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/events/onscroll/scrollobserver-callbacks"
+                },
+                {
+                    "file": "events-onscroll-scrollobserver-callbacks-onenter.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/events/onscroll/scrollobserver-callbacks/onenter"
+                },
+                {
+                    "file": "events-onscroll-scrollobserver-callbacks-onenterforward.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/events/onscroll/scrollobserver-callbacks/onenterforward"
+                },
+                {
+                    "file": "events-onscroll-scrollobserver-callbacks-onenterbackward.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/events/onscroll/scrollobserver-callbacks/onenterbackward"
+                },
+                {
+                    "file": "events-onscroll-scrollobserver-callbacks-onleave.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/events/onscroll/scrollobserver-callbacks/onleave"
+                },
+                {
+                    "file": "events-onscroll-scrollobserver-callbacks-onleaveforward.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/events/onscroll/scrollobserver-callbacks/onleaveforward"
+                },
+                {
+                    "file": "events-onscroll-scrollobserver-callbacks-onleavebackward.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/events/onscroll/scrollobserver-callbacks/onleavebackward"
+                },
+                {
+                    "file": "events-onscroll-scrollobserver-callbacks-onupdate.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/events/onscroll/scrollobserver-callbacks/onupdate"
+                },
+                {
+                    "file": "events-onscroll-scrollobserver-callbacks-onsynccomplete.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/events/onscroll/scrollobserver-callbacks/onsynccomplete"
+                },
+                {
+                    "file": "events-onscroll-scrollobserver-callbacks-onresize.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/events/onscroll/scrollobserver-callbacks/onresize"
+                },
+                {
+                    "file": "events-onscroll-scrollobserver-methods.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/events/onscroll/scrollobserver-methods"
+                },
+                {
+                    "file": "events-onscroll-scrollobserver-methods-link.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/events/onscroll/scrollobserver-methods/link"
+                },
+                {
+                    "file": "events-onscroll-scrollobserver-methods-refresh.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/events/onscroll/scrollobserver-methods/refresh"
+                },
+                {
+                    "file": "events-onscroll-scrollobserver-methods-revert.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/events/onscroll/scrollobserver-methods/revert"
+                },
+                {
+                    "file": "events-onscroll-scrollobserver-properties.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/events/onscroll/scrollobserver-properties"
+                },
+                {
+                    "file": "svg.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/svg"
+                },
+                {
+                    "file": "svg-morphto.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/svg/morphto"
+                },
+                {
+                    "file": "svg-createdrawable.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/svg/createdrawable"
+                },
+                {
+                    "file": "svg-createmotionpath.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/svg/createmotionpath"
+                },
+                {
+                    "file": "text.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/text"
+                },
+                {
+                    "file": "text-splittext.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/text/splittext"
+                },
+                {
+                    "file": "text-splittext-textsplitter-settings.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/text/splittext/textsplitter-settings"
+                },
+                {
+                    "file": "text-splittext-textsplitter-settings-lines.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/text/splittext/textsplitter-settings/lines"
+                },
+                {
+                    "file": "text-splittext-textsplitter-settings-words.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/text/splittext/textsplitter-settings/words"
+                },
+                {
+                    "file": "text-splittext-textsplitter-settings-chars.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/text/splittext/textsplitter-settings/chars"
+                },
+                {
+                    "file": "text-splittext-textsplitter-settings-debug.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/text/splittext/textsplitter-settings/debug"
+                },
+                {
+                    "file": "text-splittext-textsplitter-settings-includespaces.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/text/splittext/textsplitter-settings/includespaces"
+                },
+                {
+                    "file": "text-splittext-textsplitter-settings-accessible.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/text/splittext/textsplitter-settings/accessible"
+                },
+                {
+                    "file": "text-splittext-split-parameters.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/text/splittext/split-parameters"
+                },
+                {
+                    "file": "text-splittext-split-parameters-class.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/text/splittext/split-parameters/class"
+                },
+                {
+                    "file": "text-splittext-split-parameters-wrap.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/text/splittext/split-parameters/wrap"
+                },
+                {
+                    "file": "text-splittext-split-parameters-clone.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/text/splittext/split-parameters/clone"
+                },
+                {
+                    "file": "text-splittext-html-template.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/text/splittext/html-template"
+                },
+                {
+                    "file": "text-splittext-textsplitter-methods.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/text/splittext/textsplitter-methods"
+                },
+                {
+                    "file": "text-splittext-textsplitter-methods-addeffect.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/text/splittext/textsplitter-methods/addeffect"
+                },
+                {
+                    "file": "text-splittext-textsplitter-methods-revert.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/text/splittext/textsplitter-methods/revert"
+                },
+                {
+                    "file": "text-splittext-textsplitter-methods-refresh.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/text/splittext/textsplitter-methods/refresh"
+                },
+                {
+                    "file": "text-splittext-textsplitter-properties.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/text/splittext/textsplitter-properties"
+                },
+                {
+                    "file": "text-scrambletext.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/text/scrambletext"
+                },
+                {
+                    "file": "text-scrambletext-scrambletext-parameters.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/text/scrambletext/scrambletext-parameters"
+                },
+                {
+                    "file": "text-scrambletext-scrambletext-parameters-text.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/text/scrambletext/scrambletext-parameters/text"
+                },
+                {
+                    "file": "text-scrambletext-scrambletext-parameters-chars.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/text/scrambletext/scrambletext-parameters/chars"
+                },
+                {
+                    "file": "text-scrambletext-scrambletext-parameters-override.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/text/scrambletext/scrambletext-parameters/override"
+                },
+                {
+                    "file": "text-scrambletext-scrambletext-parameters-ease.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/text/scrambletext/scrambletext-parameters/ease"
+                },
+                {
+                    "file": "text-scrambletext-scrambletext-parameters-cursor.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/text/scrambletext/scrambletext-parameters/cursor"
+                },
+                {
+                    "file": "text-scrambletext-scrambletext-parameters-revealrate.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/text/scrambletext/scrambletext-parameters/revealrate"
+                },
+                {
+                    "file": "text-scrambletext-scrambletext-parameters-revealdelay.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/text/scrambletext/scrambletext-parameters/revealdelay"
+                },
+                {
+                    "file": "text-scrambletext-scrambletext-parameters-settlerate.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/text/scrambletext/scrambletext-parameters/settlerate"
+                },
+                {
+                    "file": "text-scrambletext-scrambletext-parameters-settleduration.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/text/scrambletext/scrambletext-parameters/settleduration"
+                },
+                {
+                    "file": "text-scrambletext-scrambletext-parameters-delay.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/text/scrambletext/scrambletext-parameters/delay"
+                },
+                {
+                    "file": "text-scrambletext-scrambletext-parameters-duration.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/text/scrambletext/scrambletext-parameters/duration"
+                },
+                {
+                    "file": "text-scrambletext-scrambletext-parameters-perturbation.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/text/scrambletext/scrambletext-parameters/perturbation"
+                },
+                {
+                    "file": "text-scrambletext-scrambletext-parameters-from.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/text/scrambletext/scrambletext-parameters/from"
+                },
+                {
+                    "file": "text-scrambletext-scrambletext-parameters-reversed.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/text/scrambletext/scrambletext-parameters/reversed"
+                },
+                {
+                    "file": "text-scrambletext-scrambletext-parameters-seed.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/text/scrambletext/scrambletext-parameters/seed"
+                },
+                {
+                    "file": "text-scrambletext-scrambletext-callbacks.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/text/scrambletext/scrambletext-callbacks"
+                },
+                {
+                    "file": "text-scrambletext-scrambletext-callbacks-onchange.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/text/scrambletext/scrambletext-callbacks/onchange"
+                },
+                {
+                    "file": "utilities.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities"
+                },
+                {
+                    "file": "utilities-stagger.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/stagger"
+                },
+                {
+                    "file": "utilities-stagger-time-staggering.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/stagger/time-staggering"
+                },
+                {
+                    "file": "utilities-stagger-values-staggering.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/stagger/values-staggering"
+                },
+                {
+                    "file": "utilities-stagger-timeline-positions-staggering.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/stagger/timeline-positions-staggering"
+                },
+                {
+                    "file": "utilities-stagger-stagger-value-types.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/stagger/stagger-value-types"
+                },
+                {
+                    "file": "utilities-stagger-stagger-value-types-numerical-value.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/stagger/stagger-value-types/numerical-value"
+                },
+                {
+                    "file": "utilities-stagger-stagger-value-types-range-value.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/stagger/stagger-value-types/range-value"
+                },
+                {
+                    "file": "utilities-stagger-stagger-parameters.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/stagger/stagger-parameters"
+                },
+                {
+                    "file": "utilities-stagger-stagger-parameters-stagger-start.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/stagger/stagger-parameters/stagger-start"
+                },
+                {
+                    "file": "utilities-stagger-stagger-parameters-stagger-from.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/stagger/stagger-parameters/stagger-from"
+                },
+                {
+                    "file": "utilities-stagger-stagger-parameters-stagger-reversed.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/stagger/stagger-parameters/stagger-reversed"
+                },
+                {
+                    "file": "utilities-stagger-stagger-parameters-stagger-ease.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/stagger/stagger-parameters/stagger-ease"
+                },
+                {
+                    "file": "utilities-stagger-stagger-parameters-stagger-grid.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/stagger/stagger-parameters/stagger-grid"
+                },
+                {
+                    "file": "utilities-stagger-stagger-parameters-stagger-grid-axis.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/stagger/stagger-parameters/stagger-grid-axis"
+                },
+                {
+                    "file": "utilities-stagger-stagger-parameters-stagger-modifier.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/stagger/stagger-parameters/stagger-modifier"
+                },
+                {
+                    "file": "utilities-stagger-stagger-parameters-stagger-use.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/stagger/stagger-parameters/stagger-use"
+                },
+                {
+                    "file": "utilities-stagger-stagger-parameters-stagger-total.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/stagger/stagger-parameters/stagger-total"
+                },
+                {
+                    "file": "utilities-stagger-stagger-parameters-stagger-jitter.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/stagger/stagger-parameters/stagger-jitter"
+                },
+                {
+                    "file": "utilities-dollar-sign.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/dollar-sign"
+                },
+                {
+                    "file": "utilities-get.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/get"
+                },
+                {
+                    "file": "utilities-set.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/set"
+                },
+                {
+                    "file": "utilities-clean-inline-styles.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/clean-inline-styles"
+                },
+                {
+                    "file": "utilities-remove.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/remove"
+                },
+                {
+                    "file": "utilities-sync.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/sync"
+                },
+                {
+                    "file": "utilities-createtimekeeper.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/createtimekeeper"
+                },
+                {
+                    "file": "utilities-random.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/random"
+                },
+                {
+                    "file": "utilities-createseededrandom.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/createseededrandom"
+                },
+                {
+                    "file": "utilities-random-pick.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/random-pick"
+                },
+                {
+                    "file": "utilities-shuffle.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/shuffle"
+                },
+                {
+                    "file": "utilities-round.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/round"
+                },
+                {
+                    "file": "utilities-clamp.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/clamp"
+                },
+                {
+                    "file": "utilities-snap.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/snap"
+                },
+                {
+                    "file": "utilities-wrap.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/wrap"
+                },
+                {
+                    "file": "utilities-map-range.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/map-range"
+                },
+                {
+                    "file": "utilities-lerp.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/lerp"
+                },
+                {
+                    "file": "utilities-damp.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/damp"
+                },
+                {
+                    "file": "utilities-round-pad.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/round-pad"
+                },
+                {
+                    "file": "utilities-pad-start.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/pad-start"
+                },
+                {
+                    "file": "utilities-pad-end.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/pad-end"
+                },
+                {
+                    "file": "utilities-deg-to-rad.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/deg-to-rad"
+                },
+                {
+                    "file": "utilities-rad-to-deg.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/rad-to-deg"
+                },
+                {
+                    "file": "utilities-chain-able-utility-functions.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/chain-able-utility-functions"
+                },
+                {
+                    "file": "utilities-parsecolor.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/utilities/parsecolor"
+                },
+                {
+                    "file": "easings.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/easings"
+                },
+                {
+                    "file": "easings-built-in-eases.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/easings/built-in-eases"
+                },
+                {
+                    "file": "easings-cubic-bezier-easing.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/easings/cubic-bezier-easing"
+                },
+                {
+                    "file": "easings-linear-easing.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/easings/linear-easing"
+                },
+                {
+                    "file": "easings-steps-easing.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/easings/steps-easing"
+                },
+                {
+                    "file": "easings-irregular-easing.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/easings/irregular-easing"
+                },
+                {
+                    "file": "easings-spring.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/easings/spring"
+                },
+                {
+                    "file": "web-animation-api.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/web-animation-api"
+                },
+                {
+                    "file": "web-animation-api-when-to-use-waapi.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/web-animation-api/when-to-use-waapi"
+                },
+                {
+                    "file": "web-animation-api-hardware-accelerated-animations.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/web-animation-api/hardware-accelerated-animations"
+                },
+                {
+                    "file": "web-animation-api-improvements-to-the-web-animation-api.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/web-animation-api/improvements-to-the-web-animation-api"
+                },
+                {
+                    "file": "web-animation-api-improvements-to-the-web-animation-api-sensible-defaults.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/web-animation-api/improvements-to-the-web-animation-api/sensible-defaults"
+                },
+                {
+                    "file": "web-animation-api-multi-targets-animation.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/web-animation-api/multi-targets-animation"
+                },
+                {
+                    "file": "web-animation-api-default-units.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/web-animation-api/default-units"
+                },
+                {
+                    "file": "web-animation-api-function-based-values.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/web-animation-api/function-based-values"
+                },
+                {
+                    "file": "web-animation-api-individual-css-transforms.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/web-animation-api/individual-css-transforms"
+                },
+                {
+                    "file": "web-animation-api-individual-property-parameters.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/web-animation-api/individual-property-parameters"
+                },
+                {
+                    "file": "web-animation-api-spring-and-custom-easings.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/web-animation-api/spring-and-custom-easings"
+                },
+                {
+                    "file": "web-animation-api-api-differences-with-native-waapi.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/web-animation-api/api-differences-with-native-waapi"
+                },
+                {
+                    "file": "web-animation-api-api-differences-with-native-waapi-iterations.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/web-animation-api/api-differences-with-native-waapi/iterations"
+                },
+                {
+                    "file": "web-animation-api-api-differences-with-native-waapi-direction.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/web-animation-api/api-differences-with-native-waapi/direction"
+                },
+                {
+                    "file": "web-animation-api-api-differences-with-native-waapi-easing.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/web-animation-api/api-differences-with-native-waapi/easing"
+                },
+                {
+                    "file": "web-animation-api-api-differences-with-native-waapi-finished.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/web-animation-api/api-differences-with-native-waapi/finished"
+                },
+                {
+                    "file": "web-animation-api-waapi-convertease.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/web-animation-api/waapi-convertease"
+                },
+                {
+                    "file": "engine.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/engine"
+                },
+                {
+                    "file": "engine-engine-parameters.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/engine/engine-parameters"
+                },
+                {
+                    "file": "engine-engine-parameters-timeunit-seconds-milliseconds.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/engine/engine-parameters/timeunit-seconds-milliseconds"
+                },
+                {
+                    "file": "engine-engine-parameters-speed.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/engine/engine-parameters/speed"
+                },
+                {
+                    "file": "engine-engine-parameters-fps.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/engine/engine-parameters/fps"
+                },
+                {
+                    "file": "engine-engine-parameters-precision.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/engine/engine-parameters/precision"
+                },
+                {
+                    "file": "engine-engine-parameters-pauseondocumenthidden.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/engine/engine-parameters/pauseondocumenthidden"
+                },
+                {
+                    "file": "engine-engine-methods.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/engine/engine-methods"
+                },
+                {
+                    "file": "engine-engine-methods-update.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/engine/engine-methods/update"
+                },
+                {
+                    "file": "engine-engine-methods-pause.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/engine/engine-methods/pause"
+                },
+                {
+                    "file": "engine-engine-methods-resume.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/engine/engine-methods/resume"
+                },
+                {
+                    "file": "engine-engine-properties.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/engine/engine-properties"
+                },
+                {
+                    "file": "engine-engine-defaults.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/engine/engine-defaults"
+                },
+                {
+                    "file": "adapters.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/adapters"
+                },
+                {
+                    "file": "adapters-threejs-adapter.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/adapters/threejs-adapter"
+                },
+                {
+                    "file": "adapters-threejs-adapter-threejs-object-property-adapter.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/adapters/threejs-adapter/threejs-object-property-adapter"
+                },
+                {
+                    "file": "adapters-threejs-adapter-threejs-transforms-adapter.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/adapters/threejs-adapter/threejs-transforms-adapter"
+                },
+                {
+                    "file": "adapters-threejs-adapter-threejs-materials-and-uniforms.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/adapters/threejs-adapter/threejs-materials-and-uniforms"
+                },
+                {
+                    "file": "adapters-threejs-adapter-threejs-instanced-and-batched-meshes.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/adapters/threejs-adapter/threejs-instanced-and-batched-meshes"
+                },
+                {
+                    "file": "adapters-threejs-adapter-threejs-adapter-common-gotchas.txt",
+                    "format": "html",
+                    "url": "https://animejs.com/documentation/adapters/threejs-adapter/threejs-adapter-common-gotchas"
                 }
             ],
             "kind": "fetch",
             "license": "MIT",
             "name": "anime.js",
-            "note": "The anime repo has no docs/ folder \u2014 the docs live on animejs.com. The landing page and /animation were verified fetchable (6004 and 7435 bytes of text); the other pages follow the same URL pattern and are skipped with a warning if they 404.",
-            "ref": "v4.5.0",
+            "note": "Docs live on animejs.com (v5). The repo has no docs/ folder. Pinned to 5.0.1: the release commit is bfe3979 (2026-12-08, message '5.0.1'); no v5.0.1 tag exists yet, so ref is master at that commit. Fetch list is the full ENGINE sidebar (422 pages, read from the live nav 2026-12-10); the Editor section (45 pages, visual-editor tool) is deliberately excluded. The app still pins anime.js 4.5.0 in app/routes/pages.py \u2014 upgrade separately if wanted.",
+            "ref": "master",
             "repo": "https://github.com/juliangarnier/anime.git",
-            "sha": "2c9cf8ea00329f6768c7d7902252ed977d75ce42",
+            "sha": "bfe397900d3a6309f39c82213e82b86d54a9b0bb",
             "slug": "anime",
-            "version": "4.5.0"
+            "version": "5.0.1"
         },
         {
             "fetches": [
