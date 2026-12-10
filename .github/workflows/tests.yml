@@ -1,0 +1,48 @@
+name: Tests
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+# Cancel superseded runs: a newer commit on the same PR or on main
+# replaces the run for the older one.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v7.0.1
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v10.4.2
+
+      # Same command as the repo's own "FastVercel: Sync uv dependencies" task.
+      - name: Sync dependencies
+        run: uv sync --project app --extra dev --no-install-project
+
+      # Same command as the repo's own "FastVercel: Test" task.
+      # ubuntu-latest has Docker, so the testcontainers smoke test runs
+      # for real here instead of skipping as it does without a daemon.
+      - name: Run pytest
+        run: app/.venv/bin/python -m pytest tests/ -v
+
+      # AGENTS.md verification bar: `ty check` in app/.
+      - name: Type check (ty)
+        working-directory: app
+        env:
+          VIRTUAL_ENV: ${{ github.workspace }}/app/.venv
+        run: .venv/bin/ty check
+
+      # ruff is not a dev dependency; run it via uvx as in local verification.
+      - name: Lint (ruff)
+        run: uvx ruff check app tests
