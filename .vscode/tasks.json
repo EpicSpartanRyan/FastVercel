@@ -4,6 +4,36 @@
       "description": "Question for the docs RAG",
       "id": "ragQuery",
       "type": "promptString"
+    },
+    {
+      "description": "Source to re-ingest into the existing collection",
+      "id": "ragSource",
+      "options": [
+        "fastapi",
+        "sqlmodel",
+        "sqlalchemy",
+        "pydantic",
+        "starlette",
+        "mangum",
+        "uvicorn",
+        "jinja",
+        "python-multipart",
+        "python-jose",
+        "authlib",
+        "httpx2",
+        "pytest",
+        "testcontainers-python",
+        "ty",
+        "ruff",
+        "uv",
+        "anime",
+        "motion",
+        "lottie-web",
+        "htmx",
+        "vercel",
+        "semgrep"
+      ],
+      "type": "pickString"
     }
   ],
   "tasks": [
@@ -65,6 +95,19 @@
     {
       "command": "sed -i 's/\\r$//' ${workspaceFolder}/.rag/build-rag.sh && bash ${workspaceFolder}/.rag/build-rag.sh",
       "label": "RAG: Build",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "presentation": {
+        "panel": "shared",
+        "reveal": "always"
+      },
+      "problemMatcher": [],
+      "type": "shell"
+    },
+    {
+      "command": "sed -i 's/\\r$//' ${workspaceFolder}/.rag/build-rag.sh && bash ${workspaceFolder}/.rag/build-rag.sh --only ${input:ragSource}",
+      "label": "RAG: Re-ingest one source",
       "options": {
         "cwd": "${workspaceFolder}"
       },
