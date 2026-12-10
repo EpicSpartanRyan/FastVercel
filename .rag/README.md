@@ -34,12 +34,10 @@ chunks (ATX-header sections, max 2000 chars), embeds with Ollama
 collection (hybrid BM25+RRF + int8 quantization); ends with three
 verification searches (top score ≥ 0.3).
 
-After the build, commit the staged docs — they are the `get_doc`
-source and they belong in the repo:
-
-```sh
-git add .rag/docs/sources && git commit -m "rag: stage FastVercel docs sources"
-```
+The staged docs live in `.rag/docs/sources/` — build output, gitignored;
+the build re-downloads them deterministically from the pinned refs in
+`.rag/docs/sources.json`, and `get_doc` reads them from disk. Nothing
+after the build needs a manual command: the sources are never committed.
 
 ## Rebuilds
 
@@ -151,6 +149,7 @@ Notes:
 - `ensure-bm25-index.py` — create the BM25 text index.
 - `eval-rag-hybrid.py` — Recall@10/MRR, dense vs hybrid.
 - `docs/sources.json` — the source registry.
-- `docs/sources/` — staged docs (committed after the build).
+- `docs/sources/` — staged docs (build output, gitignored; the build
+  re-downloads them from the pinned refs).
 - `docs/qdrant/` — Qdrant storage (gitignored, never committed).
 - `requirements-rag.txt` — Python deps for the venv.

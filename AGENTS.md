@@ -93,9 +93,9 @@ database file, and nothing the user did not ask for.
 ## MCP servers
 
 - Five servers, in the versioned `.vscode/cline_mcp_settings.json`,
-  installed by the "MCP: Install Servers" task (it copies the file to
-  `~/.cline/data/settings/` only when the destination does not exist —
-  so an existing install needs a new server added manually).
+  installed by the "MCP: Install Servers" task (it merges the repo's
+  servers into the existing file, adding only the missing ones —
+  never overwriting or removing — so no manual merge is ever needed).
 - `blackbox`: diagnostics and debugging. The extension
   (`akash-cx.blackbox-debug`) keeps a launcher at
   `~/.blackbox/blackbox-mcp.js` once it has run in a window — the MCP
@@ -153,8 +153,8 @@ database file, and nothing the user did not ask for.
   collection, one source at a time.
 - Qdrant storage lives at `.rag/docs/qdrant/` (gitignored, never
   committed). The staged docs live at `.rag/docs/sources/`
-  (committed — commit them after the build; they are the `get_doc`
-  source). A plain run recreates the collection first (fresh
+  (build output, gitignored — the build re-downloads them from the
+  pinned refs; they are the `get_doc` source). A plain run recreates the collection first (fresh
   deterministic build, no partial state); pass `--resume` to keep the
   existing collection and skip sources already done, or
   `--only <slug>` to re-ingest a single source.
@@ -179,10 +179,7 @@ database file, and nothing the user did not ask for.
   or with the `query_docs` tool of the `docs-rag` MCP server
   (`.rag/query-rag-mcp.py`, stdio, read-only). The server is
   installed by the "MCP: Install Servers" task, next to the other
-  servers — but that task only copies the settings when the
-  destination does not exist yet, so an existing install needs the
-  `docs-rag` entry added to
-  `~/.cline/data/settings/cline_mcp_settings.json` manually.
+  servers — the task merges it into existing settings automatically.
   The same server's `get_doc` tool returns one source document (source +
   file from a `query_docs` hit), read from `.rag/docs/sources/`,
   in ~12000-character pages — pass `offset` to keep reading past the

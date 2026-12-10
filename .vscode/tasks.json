@@ -63,7 +63,7 @@
       "type": "shell"
     },
     {
-      "command": "bash ${workspaceFolder}/.rag/build-rag.sh",
+      "command": "sed -i 's/\\r$//' ${workspaceFolder}/.rag/build-rag.sh && bash ${workspaceFolder}/.rag/build-rag.sh",
       "label": "RAG: Build",
       "options": {
         "cwd": "${workspaceFolder}"
@@ -103,10 +103,10 @@
     },
     {
       "args": [
-        "-c",
-        "set -Eeuo pipefail; DEST=\"$HOME/.cline/data/settings/cline_mcp_settings.json\"; if [ ! -f \"$DEST\" ]; then mkdir -p \"$(dirname \"$DEST\")\"; cp \"${workspaceFolder}/.vscode/cline_mcp_settings.json\" \"$DEST\"; echo \"Installed cline_mcp_settings.json to $DEST\"; else echo \"cline_mcp_settings.json already exists at $DEST - merge manually if needed\"; fi"
+        "${workspaceFolder}/.vscode/merge-mcp-settings.py",
+        "${workspaceFolder}/.vscode/cline_mcp_settings.json"
       ],
-      "command": "bash",
+      "command": "python3",
       "label": "MCP: Install Servers",
       "options": {
         "cwd": "${workspaceFolder}"
