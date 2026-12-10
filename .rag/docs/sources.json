@@ -295,9 +295,19 @@
                     "url": "https://motion.dev/docs/animate"
                 },
                 {
-                    "file": "timeline.txt",
+                    "file": "timeline-sequences.txt",
                     "format": "html",
-                    "url": "https://motion.dev/docs/timeline"
+                    "url": "https://motion.dev/docs/timeline-sequences"
+                },
+                {
+                    "file": "layout-animations.txt",
+                    "format": "html",
+                    "url": "https://motion.dev/docs/layout-animations"
+                },
+                {
+                    "file": "animate-view.txt",
+                    "format": "html",
+                    "url": "https://motion.dev/docs/animate-view"
                 },
                 {
                     "file": "scroll.txt",
@@ -305,20 +315,55 @@
                     "url": "https://motion.dev/docs/scroll"
                 },
                 {
-                    "file": "gestures.txt",
+                    "file": "easing-functions.txt",
                     "format": "html",
-                    "url": "https://motion.dev/docs/gestures"
+                    "url": "https://motion.dev/docs/easing-functions"
                 },
                 {
-                    "file": "layout-animations.txt",
+                    "file": "drag.txt",
                     "format": "html",
-                    "url": "https://motion.dev/docs/layout-animations"
+                    "url": "https://motion.dev/docs/drag"
+                },
+                {
+                    "file": "hover.txt",
+                    "format": "html",
+                    "url": "https://motion.dev/docs/hover"
+                },
+                {
+                    "file": "inview.txt",
+                    "format": "html",
+                    "url": "https://motion.dev/docs/inview"
+                },
+                {
+                    "file": "pinch.txt",
+                    "format": "html",
+                    "url": "https://motion.dev/docs/pinch"
+                },
+                {
+                    "file": "press.txt",
+                    "format": "html",
+                    "url": "https://motion.dev/docs/press"
+                },
+                {
+                    "file": "resize.txt",
+                    "format": "html",
+                    "url": "https://motion.dev/docs/resize"
+                },
+                {
+                    "file": "spring.txt",
+                    "format": "html",
+                    "url": "https://motion.dev/docs/spring"
+                },
+                {
+                    "file": "stagger.txt",
+                    "format": "html",
+                    "url": "https://motion.dev/docs/stagger"
                 }
             ],
             "kind": "fetch",
             "license": "MIT",
             "name": "Motion",
-            "note": "The motion repo has no docs/ folder (only READMEs) \u2014 the docs live on motion.dev. /docs and /docs/animate were verified fetchable (2838 and 18333 bytes of text); the other pages follow the same URL pattern and are skipped with a warning if they 404.",
+            "note": "The motion repo has no docs/ folder (only READMEs) \u2014 the docs live on motion.dev. /docs/timeline redirects to /docs/animate (timeline content is /docs/timeline-sequences); /docs/gestures 404s (Gestures is a sidebar group, not a page \u2014 use the individual gesture pages); /docs/springs 404s, singular /docs/spring is real. Pages verified against the live JS sidebar 2026-12-10.",
             "ref": "v15.0.1",
             "repo": "https://github.com/motiondivision/motion.git",
             "sha": "00dc9a024f3793fdd8f1d7b377cf61d0fd274db4",
