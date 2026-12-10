@@ -22,3 +22,4 @@ __pycache__/
 .rag/docs/qdrant/
 .rag/docs/sources/
 
+.qdrant-initialized
