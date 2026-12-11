@@ -5,13 +5,22 @@ database file, and nothing the user did not ask for.
 
 ## Environment
 
-- VS Code in the devcontainer (Python 3.12, uv, Node 22, Starship).
+- VS Code in the devcontainer (Python 3.12, uv, Node 22, Starship). The
+  container user is `vscode` (non-root); on creation the postCreateCommand
+  fixes bind-mount ownership (Windows hosts show files as root), sets
+  `core.fileMode false` (Windows mounts everything executable, which
+  otherwise dirties git with phantom changes) and installs dependencies,
+  so the working tree starts clean. `.gitattributes` forces LF and the
+  editor is set to `files.eol: "\n"` for the same reason. Everything else
+  runs through VS Code tasks — no manual commands for the user.
+- Named volumes keep `/home/vscode/.fastvercel-rag` (RAG venv, Qdrant
+  binary, logs) and `/home/vscode/.cline` (Cline provider and MCP
+  settings) across container rebuilds; postCreate chowns them to `vscode`
+  because fresh volumes mount root-owned.
 - Cline (`saoudrizwan.claude-dev`) is the coding agent.
 - Cline talks to local Ollama at `http://host.docker.internal:11434` inside
   the container, not `localhost`.
-- Plan model: `qwen4` (Qwen4-35B-A3B), chosen by the user; whether it works
-  as an interactive Plan model is still the user's open decision. Act model:
-  `mellum-cline`.
+- Plan and Act model: `mellum-cline`.
 - Node 22 is installed as a devcontainer feature: `npx skills install` and
   the Blackbox MCP server need it.
 
